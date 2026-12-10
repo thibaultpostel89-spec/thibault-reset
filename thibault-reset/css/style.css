@@ -582,10 +582,10 @@ button { font-family: inherit; cursor: pointer; }
 .lever-head {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 14px;
   margin-bottom: 14px;
 }
-.lever-icon { color: var(--gold); flex-shrink: 0; }
+.lever-icon { color: var(--gold); flex-shrink: 0; width: 52px; height: 52px; }
 .lever-label {
   font-weight: 700;
   font-size: 14.3px;
