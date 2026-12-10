@@ -2972,3 +2972,25 @@ figure.pillar-visual { margin: 0; }
   .start-card { padding: 22px 20px 18px; }
   .start-icon { margin-bottom: 12px; }
 }
+
+/* method: somatic tension map (image + HTML labels) */
+.pillar-intro.solo { grid-template-columns: 1fr; max-width: 820px; margin-bottom: 26px; }
+.tension-map { position: relative; margin: 0 auto 44px; max-width: 1132px; }
+.tension-map img {
+  display: block; width: 100%; height: auto;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 3%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 6%, #000 80%, transparent 100%);
+  -webkit-mask-composite: source-in;
+          mask-image: linear-gradient(to right, transparent 0, #000 3%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 6%, #000 80%, transparent 100%);
+          mask-composite: intersect;
+}
+.tm-labels { list-style: none; margin: 0; padding: 0; }
+.tm-label { position: absolute; max-width: 30%; text-align: left; }
+.tm-label strong { display: block; font-family: var(--font-serif); font-weight: 400; font-size: clamp(18px, 2.2vw, 30px); line-height: 1.1; color: var(--brown-deep); margin-bottom: 4px; }
+.tm-label span { display: block; font-size: clamp(12.5px, 1.25vw, 16px); line-height: 1.4; color: var(--text-secondary); }
+@media (max-width: 760px) {
+  .tension-map img { aspect-ratio: 1 / 1; object-fit: cover; object-position: 22% 50%; border-radius: 14px; -webkit-mask-image: none; mask-image: none; }
+  .tm-labels { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; margin-top: 18px; }
+  .tm-label { position: static; max-width: none; padding-left: 12px; border-left: 2px solid var(--gold); }
+  .tm-label strong { font-size: 20px; }
+  .tm-label span { font-size: 14px; }
+}
