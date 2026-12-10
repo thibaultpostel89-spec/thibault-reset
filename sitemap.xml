@@ -50,6 +50,38 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://soma-roots.com/thibault-reset/workshops/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/workshops/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/workshops/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/workshops/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soma-roots.com/thibault-reset/fr/workshops/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/workshops/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/workshops/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/workshops/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soma-roots.com/thibault-reset/programs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/programs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/programs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/programs/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soma-roots.com/thibault-reset/fr/programs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/programs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/programs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/programs/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://soma-roots.com/thibault-reset/audit/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
