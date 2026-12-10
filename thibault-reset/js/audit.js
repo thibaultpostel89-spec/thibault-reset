@@ -824,17 +824,50 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
       try { if (localStorage.getItem(SEEN)) return; } catch (e) {}
     }
 
+    var FR = (document.documentElement.lang || '').toLowerCase().indexOf('fr') === 0;
+    var T = FR ? {
+      kicker: 'Tu h&eacute;sites encore ?',
+      title: 'Comprends ce qui te <em>freine</em> vraiment.',
+      intro: 'Fais le <strong>Human Performance Audit</strong> gratuit : une auto-&eacute;valuation rapide, inspir&eacute;e par la science, pour y voir clair sur ton &eacute;tat actuel et tes prochaines &eacute;tapes.',
+      r1t: '21 questions cibl&eacute;es', r1d: 'Sur le stress, l&rsquo;&eacute;nergie, la concentration, le sommeil, la respiration et plus.',
+      r2t: 'Un instantan&eacute; clair de ta situation', r2d: 'Un score sur 9 dimensions de performance et de r&eacute;cup&eacute;ration.',
+      r3t: 'Des prochaines &eacute;tapes personnalis&eacute;es', r3d: 'Ton principal point de blocage et des recommandations concr&egrave;tes.',
+      cta: 'Faire l&rsquo;audit gratuit', micro: 'Gratuit &middot; Environ 3 minutes &middot; R&eacute;sultats &agrave; l&rsquo;&eacute;cran',
+      close: 'Fermer'
+    } : {
+      kicker: 'Still deciding?',
+      title: 'Understand what&rsquo;s <em>really</em> holding you back.',
+      intro: 'Take the free <strong>Human Performance Audit</strong>, a quick, science-informed self-assessment to get clarity on your current state and next steps.',
+      r1t: '21 focused questions', r1d: 'About stress, energy, focus, sleep, respiration and more.',
+      r2t: 'A clear snapshot of your baselines', r2d: 'Scored across 9 key dimensions of performance &amp; recovery.',
+      r3t: 'Personalized next steps', r3d: 'See your main bottleneck and practical recommendations.',
+      cta: 'Take the free audit', micro: 'Free &middot; About 3 minutes &middot; Results on screen',
+      close: 'Close'
+    };
+    var ICO = {
+      bars: '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3.5" y="13" width="4" height="7"/><rect x="10" y="9" width="4" height="11"/><rect x="16.5" y="4" width="4" height="16"/></svg>',
+      layers: '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>',
+      compass: '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg>'
+    };
+    function row(ico, t, d) {
+      return '<li class="promo-row"><span class="promo-ico">' + ico + '</span>' +
+        '<span><strong>' + t + '</strong><span>' + d + '</span></span></li>';
+    }
     var pop = el('div', 'promo-overlay');
     pop.innerHTML =
-      '<div class="promo-panel">' +
-        '<button class="promo-close" type="button" aria-label="Close">&times;</button>' +
-        '<p class="promo-eyebrow">Still deciding?</p>' +
-        '<h3 class="promo-title">Find out what is actually stuck first.</h3>' +
-        '<p class="promo-text">A free Human Performance Audit: 21 questions, about 3 minutes. ' +
-        'You get scored across 9 dimensions and see which one is your real bottleneck ' +
-        'before you spend anything.</p>' +
-        '<button class="btn btn-gold promo-cta" type="button">Take the free audit</button>' +
-        '<p class="promo-micro">Free &middot; 3 min &middot; Your results on screen</p>' +
+      '<div class="promo-panel" role="dialog" aria-modal="true" aria-labelledby="promoTitle">' +
+        '<button class="promo-close" type="button" aria-label="' + T.close + '">&times;</button>' +
+        '<div class="promo-copy">' +
+          '<p class="promo-eyebrow">' + T.kicker + '</p>' +
+          '<h3 class="promo-title" id="promoTitle">' + T.title + '</h3>' +
+          '<p class="promo-text">' + T.intro + '</p>' +
+          '<ul class="promo-rows">' +
+            row(ICO.bars, T.r1t, T.r1d) + row(ICO.layers, T.r2t, T.r2d) + row(ICO.compass, T.r3t, T.r3d) +
+          '</ul>' +
+          '<button class="btn btn-gold promo-cta" type="button">' + T.cta + ' <span aria-hidden="true">&rarr;</span></button>' +
+          '<p class="promo-micro">' + T.micro + '</p>' +
+        '</div>' +
+        '<div class="promo-visual" aria-hidden="true"></div>' +
       '</div>';
     document.body.appendChild(pop);
 
