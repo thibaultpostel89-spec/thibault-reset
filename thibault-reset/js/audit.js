@@ -39,6 +39,8 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
   var QUESTIONS = [
     { s: 'info', type: 'email', label: 'Your email', req: true },
     { s: 'info', type: 'text', label: 'Your name', req: true },
+    /* GDPR: answers can describe health, so explicit consent (Art. 9(2)(a)) is required before the questions. */
+    { s: 'info', type: 'consent', label: 'Consent', q: 'How your answers are used', req: true },
 
     /* I — Performance & Focus */
     { s: 'focus', type: 'scale', label: 'Focus', q: 'How well can you stay on one complex task without switching tabs, checking your phone or looking for another hit of stimulation?', lo: 'I lose focus almost immediately', hi: 'I can stay deeply focused for a long time', req: true, dim: 'cognitive' },
@@ -507,6 +509,23 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
       });
       wrap.appendChild(el('p', 'audit-help', 'Select all that apply.'));
 
+    } else if (q.type === 'consent') {
+      var fr = (document.documentElement.lang || '').indexOf('fr') === 0;
+      var privacy = fr ? '/thibault-reset/fr/privacy/' : '/thibault-reset/privacy/';
+      wrap.appendChild(el('p', 'audit-help', fr
+        ? 'Certaines questions portent sur ton sommeil, ta respiration, tes tensions et ton stress. Ces réponses peuvent constituer des données de santé.'
+        : 'Some questions ask about your sleep, breathing, tension and stress. These answers can count as health data.'));
+      var lab = el('label', 'audit-consent');
+      var cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = !!answers[i];
+      cb.onchange = function () { answers[i] = cb.checked ? new Date().toISOString() : ''; save(); };
+      lab.appendChild(cb);
+      lab.appendChild(el('span', '', fr
+        ? 'J&rsquo;accepte que mon nom, mon e-mail et mes réponses, y compris celles liées à ma santé, soient envoyés à Thibault Postel et utilisés uniquement pour préparer mes résultats et notre échange. Je peux retirer mon consentement à tout moment. <a href="' + privacy + '" target="_blank" rel="noopener">Politique de confidentialité</a>'
+        : 'I agree that my name, email and answers, including health-related ones, are sent to Thibault Postel and used only to prepare my results and our conversation. I can withdraw my consent at any time. <a href="' + privacy + '" target="_blank" rel="noopener">Privacy policy</a>'));
+      wrap.appendChild(lab);
+
     } else if (q.type === 'longtext') {
       var ta = el('textarea', 'audit-field');
       ta.rows = 5;
@@ -536,7 +555,8 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
   function next() {
     var q = cur();
     if (!isAnswered(q)) {
-      showError(q.type === 'multi' ? 'Pick at least one option.' : 'This one is required.');
+      showError(q.type === 'multi' ? 'Pick at least one option.'
+        : q.type === 'consent' ? 'Please tick the box to continue.' : 'This one is required.');
       return;
     }
     if (q.type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(answers[q._i]).trim())) {
@@ -670,7 +690,7 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
     });
     body.appendChild(list);
     body.appendChild(el('p', 'audit-disclaimer',
-      'This is a self-assessment designed to help identify useful starting points. It is not a medical diagnosis.'));
+      'This is an educational self-report questionnaire. Your scores reflect your answers, not physiological measurements, and they are not a medical diagnosis.'));
 
     var weakest = scores.length ? scores[0].name : 'your lowest score';
     var cta = el('div', 'audit-cta');
@@ -698,9 +718,9 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
           '<div class="audit-choice">' +
             '<div class="audit-pick">' +
               '<p class="audit-pick-price">Free</p>' +
-              '<p class="audit-pick-name">30-minute call</p>' +
-              '<p class="audit-pick-desc">We go through your scores together, identify what matters ' +
-              'most, and leave you with a clear next step you can apply on your own.</p>' +
+              '<p class="audit-pick-name">Discovery &amp; Practice Call</p>' +
+              '<p class="audit-pick-desc">30 minutes. We go through your scores together, you try one short ' +
+              'practice with me, and you leave with a clear next step you can apply on your own.</p>' +
               '<a class="btn btn-gold-outline" href="' + CALENDLY_URL + '" target="_blank" rel="noopener">Book your free call</a>' +
             '</div>' +
             '<div class="audit-pick featured">' +
@@ -804,7 +824,8 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
       open('short');
       return;
     }
-    initPopup();
+    /* The exit/scroll pop-up is switched off: inline CTAs do the same job
+       without weighing on mobile. initPopup() is kept below in case it returns. */
   });
 
   window.RESETAudit = { open: open, close: close };
