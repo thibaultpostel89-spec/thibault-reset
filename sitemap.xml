@@ -18,54 +18,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://soma-roots.com/thibault-reset/method/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/method/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/method/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/method/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://soma-roots.com/thibault-reset/fr/method/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/method/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/method/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/method/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://soma-roots.com/thibault-reset/programs/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/programs/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/programs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/programs/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://soma-roots.com/thibault-reset/fr/programs/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/programs/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/programs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/programs/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://soma-roots.com/thibault-reset/workshops/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/workshops/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/workshops/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/workshops/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soma-roots.com/thibault-reset/fr/workshops/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/workshops/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/workshops/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/workshops/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://soma-roots.com/thibault-reset/about/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/about/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/about/"/>
@@ -80,22 +32,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/about/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://soma-roots.com/thibault-reset/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/privacy/"/>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://soma-roots.com/thibault-reset/fr/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/privacy/"/>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
   </url>
   <url>
     <loc>https://soma-roots.com/thibault-reset/audit/</loc>
