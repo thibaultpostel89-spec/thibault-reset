@@ -34,6 +34,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://soma-roots.com/thibault-reset/method/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/method/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/method/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/method/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soma-roots.com/thibault-reset/fr/method/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soma-roots.com/thibault-reset/method/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soma-roots.com/thibault-reset/fr/method/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soma-roots.com/thibault-reset/method/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://soma-roots.com/thibault-reset/audit/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
