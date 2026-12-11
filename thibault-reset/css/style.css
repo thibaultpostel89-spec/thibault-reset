@@ -3036,3 +3036,9 @@ figure.pillar-visual { margin: 0; }
 @media (max-width: 900px) {
   .video-hero-shade { background: linear-gradient(180deg, rgba(30,24,18,0.25) 0%, rgba(30,24,18,0.5) 40%, rgba(30,24,18,0.72) 100%); }
 }
+/* hero shade: a bit darker overall (between first and lighter version) */
+.video-hero .hero-video { filter: brightness(0.8); }
+.video-hero-shade { background: radial-gradient(ellipse 62% 80% at 18% 55%, rgba(30,24,18,0.72) 0%, rgba(30,24,18,0.5) 55%, rgba(30,24,18,0.12) 100%), linear-gradient(90deg, rgba(30,24,18,0.5) 0%, rgba(30,24,18,0.25) 50%, rgba(30,24,18,0.1) 100%); }
+@media (max-width: 900px) {
+  .video-hero-shade { background: linear-gradient(180deg, rgba(30,24,18,0.4) 0%, rgba(30,24,18,0.62) 40%, rgba(30,24,18,0.82) 100%); }
+}
