@@ -3107,3 +3107,22 @@ figure.pillar-visual { margin: 0; }
 #experience .first-step-panel { background: #E8E0D3; }
 .exp-paths { grid-template-columns: 1fr 1fr; max-width: 1080px; margin: 22px auto 0; }
 @media (max-width: 900px) { .exp-paths { grid-template-columns: 1fr; } }
+
+/* Workshop participant benefits */
+.perks { max-width: 1080px; margin: 0 auto; text-align: center; background: var(--brown-deep); color: var(--cream); border-radius: 22px; padding: 44px 34px 32px; }
+.perks .first-kicker { color: var(--gold-light); }
+.perks-title { font-size: clamp(26px, 3vw, 36px); color: var(--cream); margin: 0 0 12px; }
+.perks-sub { color: rgba(243,238,228,0.78); font-size: 17px; margin: 0 auto 30px; max-width: 620px; }
+.perk-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+.perk-step { background: rgba(243,238,228,0.06); border: 1px solid rgba(210,171,116,0.3); border-radius: 16px; padding: 24px 22px; display: flex; flex-direction: column; }
+.perk-num { width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: #fff; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+.perk-step h3 { font-family: var(--font-sans); font-size: 19px; font-weight: 600; color: var(--cream); margin: 0 0 8px; }
+.perk-step p { color: rgba(243,238,228,0.8); font-size: 15.5px; line-height: 1.6; margin: 0 0 16px; }
+.perk-step p strong { color: var(--gold-light); }
+.perk-link { margin-top: auto; color: var(--gold-light); font-weight: 600; font-size: 15px; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; font-family: inherit; text-decoration: none; }
+.perk-link:hover { text-decoration: underline; }
+.perks-note { font-size: 13.5px; color: rgba(243,238,228,0.6); margin: 22px 0 0; }
+@media (max-width: 900px) { .perk-steps { grid-template-columns: 1fr; } .perks { padding: 32px 18px 24px; } }
+.offer-perk { margin: -4px 0 14px; font-size: 14px; }
+.offer-perk a { color: var(--gold); font-weight: 600; text-decoration: none; border-bottom: 1px dashed rgba(176,141,87,0.6); }
+.cmp-table small, .cmp-cards small { display: block; font-size: 12.5px; color: var(--gold); font-weight: 600; margin-top: 2px; }
