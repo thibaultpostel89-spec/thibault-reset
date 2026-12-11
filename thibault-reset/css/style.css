@@ -3003,3 +3003,27 @@ figure.pillar-visual { margin: 0; }
 @keyframes coh-scroll { from { transform: translateX(0); } to { transform: translateX(-480px); } }
 @media (prefers-reduced-motion: reduce) { .coh-scroll { animation: none; } }
 .ladder-intro { max-width: 760px; margin: -8px auto 28px; text-align: center; font-size: 16.5px; line-height: 1.65; color: rgba(243,238,228,0.75); }
+
+/* Method: video hero */
+.video-hero { text-align: left; padding: 110px 0 96px; min-height: 640px; display: flex; align-items: center; }
+.video-hero .container { width: 100%; }
+.video-hero-media { position: absolute; inset: 0; z-index: 0; background: var(--brown-deep); }
+.video-hero .hero-video { filter: brightness(0.9) saturate(0.95); }
+.video-hero-shade { position: absolute; inset: 0; z-index: 0; background: linear-gradient(90deg, rgba(38,30,22,0.94) 0%, rgba(38,30,22,0.82) 38%, rgba(38,30,22,0.25) 72%, rgba(38,30,22,0.1) 100%), linear-gradient(0deg, rgba(38,30,22,0.55), transparent 35%); }
+.video-hero .container > * { max-width: 640px; }
+.video-hero .hero-divider { margin-left: 0; }
+.video-hero .page-title { font-size: clamp(40px, 5vw, 64px); line-height: 1.08; }
+.video-hero-sub { font-family: var(--font-serif); font-size: clamp(22px, 2.4vw, 30px); color: var(--cream); margin: 0 0 16px; }
+.video-hero .page-lead { margin-left: 0; }
+.video-hero .hero-actions, .video-hero .hero-pills { justify-content: flex-start; }
+.video-hero .hero-pills { max-width: 760px; }
+@media (max-width: 900px) {
+  .video-hero { min-height: 0; }
+  .video-hero-shade { background: linear-gradient(180deg, rgba(38,30,22,0.55) 0%, rgba(38,30,22,0.78) 45%, rgba(38,30,22,0.92) 100%); }
+}
+@media (max-width: 600px) {
+  .video-hero { padding: 72px 0 64px; }
+  .video-hero .page-title { font-size: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { .video-hero .hero-video { display: none !important; } .video-hero-media { background: var(--brown-deep) url(/thibault-reset/videos/method/method-hero-poster.jpg) center/cover; } }
+.video-hero .container > * { text-align: left; margin-left: 0; margin-right: 0; }
