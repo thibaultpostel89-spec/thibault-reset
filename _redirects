@@ -1,2 +1,4 @@
 # Root has no homepage yet — redirect to the main site
 /  /thibault-reset/  302
+/thibault-reset/method/*     /thibault-reset/autonomic-nervous-system-regulation/:splat     301!
+/thibault-reset/fr/method/*  /thibault-reset/fr/autonomic-nervous-system-regulation/:splat  301!
