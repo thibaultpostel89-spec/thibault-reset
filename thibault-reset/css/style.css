@@ -2783,7 +2783,7 @@ button { font-family: inherit; cursor: pointer; }
   max-width: 1040px;
   margin: 0 auto;
 }
-.venn { width: 100%; max-width: 440px; margin: 0 auto; display: block; }
+.venn { width: 100%; max-width: 500px; margin: 0 auto; display: block; }
 .together-list { text-align: left; }
 .together-list li { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--border); }
 .together-list li:last-child { border-bottom: 0; }
