@@ -1609,6 +1609,18 @@ button { font-family: inherit; cursor: pointer; }
   border-radius: 50%;
 }
 .audit-close:hover { background: var(--bg-alt); color: var(--text); }
+.audit-restart {
+  margin-left: auto;
+  border: none;
+  background: none;
+  padding: 2px 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.audit-restart:hover { color: var(--text); }
 .audit-bar {
   height: 4px;
   background: var(--border);
