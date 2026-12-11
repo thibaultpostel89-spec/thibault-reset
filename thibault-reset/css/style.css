@@ -2997,3 +2997,9 @@ figure.pillar-visual { margin: 0; }
 .rsa-playhead { animation: rsa-play 10s linear infinite; }
 @keyframes rsa-play { from { transform: translateX(0); } to { transform: translateX(484px); } }
 @media (prefers-reduced-motion: reduce) { .rsa-playhead { display: none; } }
+
+/* Method: animated coherence chart */
+.coh-scroll { animation: coh-scroll 24s linear infinite; }
+@keyframes coh-scroll { from { transform: translateX(0); } to { transform: translateX(-480px); } }
+@media (prefers-reduced-motion: reduce) { .coh-scroll { animation: none; } }
+.ladder-intro { max-width: 760px; margin: -8px auto 28px; text-align: center; font-size: 16.5px; line-height: 1.65; color: rgba(243,238,228,0.75); }
