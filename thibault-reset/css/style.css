@@ -3097,3 +3097,9 @@ figure.pillar-visual { margin: 0; }
 .first-card h3, .ws-teaser-title { font-weight: 600; }
 .first-tag { font-weight: 600; }
 .ws-teaser { background: #E8E0D3; }
+/* workshops teaser: narrower image, more room for text */
+.ws-teaser { grid-template-columns: 0.8fr 1.2fr; gap: 48px; }
+.ws-teaser-img img { aspect-ratio: 4 / 3; object-position: 45% center; }
+.ws-teaser-body { padding-right: 28px; }
+.ws-teaser-body .first-btn { width: auto; display: inline-flex; padding-left: 32px; padding-right: 32px; }
+@media (max-width: 900px) { .ws-teaser { grid-template-columns: 1fr; gap: 22px; } .ws-teaser-body .first-btn { width: 100%; } }
