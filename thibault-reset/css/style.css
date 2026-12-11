@@ -3103,3 +3103,7 @@ figure.pillar-visual { margin: 0; }
 .ws-teaser-body { padding-right: 28px; }
 .ws-teaser-body .first-btn { width: auto; display: inline-flex; padding-left: 32px; padding-right: 32px; }
 @media (max-width: 900px) { .ws-teaser { grid-template-columns: 1fr; gap: 22px; } .ws-teaser-body .first-btn { width: 100%; } }
+/* Method: experience = first-step panel + workshops/programmes cards */
+#experience .first-step-panel { background: #E8E0D3; }
+.exp-paths { grid-template-columns: 1fr 1fr; max-width: 1080px; margin: 22px auto 0; }
+@media (max-width: 900px) { .exp-paths { grid-template-columns: 1fr; } }
