@@ -3027,3 +3027,12 @@ figure.pillar-visual { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .video-hero .hero-video { display: none !important; } .video-hero-media { background: var(--brown-deep) url(/thibault-reset/videos/method/method-hero-poster.jpg) center/cover; } }
 .video-hero .container > * { text-align: left; margin-left: 0; margin-right: 0; }
+/* lighter shade so people in the video stay visible; text kept readable with a soft shadow */
+.video-hero .hero-video { filter: none; }
+.video-hero-shade { background: radial-gradient(ellipse 60% 75% at 18% 55%, rgba(30,24,18,0.62) 0%, rgba(30,24,18,0.38) 55%, rgba(30,24,18,0) 100%), linear-gradient(90deg, rgba(30,24,18,0.35) 0%, rgba(30,24,18,0.12) 50%, rgba(30,24,18,0) 75%); }
+.video-hero .page-title, .video-hero-sub, .video-hero .page-lead, .video-hero .breadcrumbs, .video-hero .hero-eyebrow { text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 2px 18px rgba(0,0,0,0.45); }
+.video-hero .page-lead { color: rgba(243,238,228,0.95); }
+.video-hero .hero-pills a { background: rgba(30,24,18,0.35); backdrop-filter: blur(4px); }
+@media (max-width: 900px) {
+  .video-hero-shade { background: linear-gradient(180deg, rgba(30,24,18,0.25) 0%, rgba(30,24,18,0.5) 40%, rgba(30,24,18,0.72) 100%); }
+}
