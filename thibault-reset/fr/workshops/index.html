@@ -152,15 +152,24 @@
 </header>
 <main>
 
-<section class="dark-hero">
-  <div class="breath-rings" aria-hidden="true"><span></span><span></span><span></span></div>
+<section class="dark-hero video-hero">
+  <div class="video-hero-media" aria-hidden="true" style="--poster:url(/thibault-reset/videos/workshops-hero-poster.jpg)">
+    <video class="hero-video hero-video-desktop" autoplay muted loop playsinline preload="metadata" poster="/thibault-reset/videos/workshops-hero-poster.jpg">
+      <source src="/thibault-reset/videos/hero-video-desktop.mp4" type="video/mp4">
+    </video>
+    <video class="hero-video hero-video-mobile" autoplay muted loop playsinline preload="metadata">
+      <source src="/thibault-reset/videos/hero-video-mobile.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="video-hero-shade" aria-hidden="true"></div>
   <div class="container">
     <p class="breadcrumbs"><a href="/thibault-reset/fr/">RESET</a> &rsaquo; Ateliers</p>
     <p class="eyebrow-title hero-eyebrow">Apprendre. Ressentir. Intégrer.</p>
     <div class="hero-divider" aria-hidden="true"></div>
     <h1 class="page-title">Ateliers de <span class="accent-light">régulation</span> du système nerveux.</h1>
     <p class="page-lead">Des ateliers pratiques, fondés sur la science, qui associent techniques de respiration, cohérence cardiaque et conscience corporelle pour soutenir l&rsquo;autorégulation et la récupération.</p>
-    <div class="hero-actions"><a class="btn btn-gold hero-cta" href="#workshop">Voir les ateliers</a><a class="btn btn-outline-light" href="#for-teams">Proposer RESET à ton équipe</a></div>
+    <div class="hero-actions"><a class="btn btn-gold hero-cta" href="#workshop">Voir les ateliers <span aria-hidden="true">&rarr;</span></a><a class="btn btn-outline-light" href="#for-teams">Proposer RESET à ton équipe</a></div>
+    <nav class="hero-pills" aria-label="Apprendre. Ressentir. Intégrer."><a href="#workshop"><svg><use href="#icon-lungs"></use></svg>Techniques de respiration</a><a href="#workshop"><svg><use href="#icon-heart-pulse"></use></svg>Cohérence cardiaque</a><a href="#workshop"><svg><use href="#icon-silhouette"></use></svg>Conscience corporelle</a></nav>
   </div>
 </section>
 

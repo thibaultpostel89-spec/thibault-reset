@@ -3042,3 +3042,4 @@ figure.pillar-visual { margin: 0; }
 @media (max-width: 900px) {
   .video-hero-shade { background: linear-gradient(180deg, rgba(30,24,18,0.4) 0%, rgba(30,24,18,0.62) 40%, rgba(30,24,18,0.82) 100%); }
 }
+@media (prefers-reduced-motion: reduce) { .video-hero-media { background: var(--brown-deep) var(--poster, none) center/cover; } }

@@ -152,15 +152,24 @@
 </header>
 <main>
 
-<section class="dark-hero">
-  <div class="breath-rings" aria-hidden="true"><span></span><span></span><span></span></div>
+<section class="dark-hero video-hero">
+  <div class="video-hero-media" aria-hidden="true" style="--poster:url(/thibault-reset/videos/workshops-hero-poster.jpg)">
+    <video class="hero-video hero-video-desktop" autoplay muted loop playsinline preload="metadata" poster="/thibault-reset/videos/workshops-hero-poster.jpg">
+      <source src="/thibault-reset/videos/hero-video-desktop.mp4" type="video/mp4">
+    </video>
+    <video class="hero-video hero-video-mobile" autoplay muted loop playsinline preload="metadata">
+      <source src="/thibault-reset/videos/hero-video-mobile.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="video-hero-shade" aria-hidden="true"></div>
   <div class="container">
     <p class="breadcrumbs"><a href="/thibault-reset/">RESET</a> &rsaquo; Workshops</p>
     <p class="eyebrow-title hero-eyebrow">Learn. Experience. Integrate.</p>
     <div class="hero-divider" aria-hidden="true"></div>
     <h1 class="page-title">Nervous system <span class="accent-light">regulation</span> workshops.</h1>
     <p class="page-lead">Practical, science-informed workshops combining breathing techniques, heart-rate coherence and somatic awareness to support self-regulation and recovery.</p>
-    <div class="hero-actions"><a class="btn btn-gold hero-cta" href="#workshop">Explore workshops</a><a class="btn btn-outline-light" href="#for-teams">Bring RESET to your team</a></div>
+    <div class="hero-actions"><a class="btn btn-gold hero-cta" href="#workshop">Explore workshops <span aria-hidden="true">&rarr;</span></a><a class="btn btn-outline-light" href="#for-teams">Bring RESET to your team</a></div>
+    <nav class="hero-pills" aria-label="Learn. Experience. Integrate."><a href="#workshop"><svg><use href="#icon-lungs"></use></svg>Breathing techniques</a><a href="#workshop"><svg><use href="#icon-heart-pulse"></use></svg>Heart-rate coherence</a><a href="#workshop"><svg><use href="#icon-silhouette"></use></svg>Somatic awareness</a></nav>
   </div>
 </section>
 
