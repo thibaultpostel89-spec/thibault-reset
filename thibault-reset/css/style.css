@@ -2994,3 +2994,6 @@ figure.pillar-visual { margin: 0; }
   .tm-label strong { font-size: 20px; }
   .tm-label span { font-size: 14px; }
 }
+.rsa-playhead { animation: rsa-play 10s linear infinite; }
+@keyframes rsa-play { from { transform: translateX(0); } to { transform: translateX(484px); } }
+@media (prefers-reduced-motion: reduce) { .rsa-playhead { display: none; } }
