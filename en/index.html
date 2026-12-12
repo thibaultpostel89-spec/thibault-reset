@@ -306,19 +306,13 @@ const R=e=>{const r=e.getBoundingClientRect();return{l:r.left+scrollX,t:r.top+sc
 function build(){sv.innerHTML="";P=[];const m=tree.getScreenCTM();if(!m)return;const pt=tree.createSVGPoint();pt.x=330;pt.y=600;const q=pt.matrixTransform(m),S={x:q.x+scrollX,y:q.y+scrollY};
 const G=R(grid),H=R(hd),B=R(btn),T=[...grid.querySelectorAll(".pw")].map(R),mob=innerWidth<700,off=mob?7:30,LX=G.l-off,RX=G.r+off,gy=G.t-(mob?16:28),yA=H.t-(mob?24:46),mid=(G.l+G.r)/2;
 sv.setAttribute("width",document.documentElement.clientWidth);sv.setAttribute("height",B.b+40);sv.style.height=(B.b+40)+"px";
-let sd=7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};const J=(a)=>(rnd()*2-1)*a;
-const sm=pts=>{let o=`M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;o+=` C${(p1[0]+(p2[0]-p0[0])/6).toFixed(1)},${(p1[1]+(p2[1]-p0[1])/6).toFixed(1)} ${(p2[0]-(p3[0]-p1[0])/6).toFixed(1)},${(p2[1]-(p3[1]-p1[1])/6).toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`}return o};
-const org=(wp,amp,step)=>{const o=[wp[0]];for(let i=0;i<wp.length-1;i++){const [x1,y1]=wp[i],[x2,y2]=wp[i+1],len=Math.hypot(x2-x1,y2-y1),n=Math.max(1,Math.round(len/step)),nx=-(y2-y1)/(len||1),ny=(x2-x1)/(len||1);for(let k=1;k<=n;k++){const t=k/n,j=(k===n)?0:J(amp);o.push([x1+(x2-x1)*t+nx*j,y1+(y2-y1)*t+ny*j])}}return o};
-const d=[],tw=[],ma=mob?3:6,ia=mob?3:5,RX2=RX+(mob?0:8),LX2=LX-(mob?0:4);
-const twig=(x,y,dir)=>{const l=(mob?12:26)+rnd()*(mob?8:22);tw.push(sm([[x,y],[x+dir*l*.55,y+l*.15+J(3)],[x+dir*l,y+l*.55+J(5)]]))};
-d.push(sm(org([[S.x,S.y],[S.x+14,S.y+60],[S.x+(RX2-S.x)*.55,yA-70],[RX2-6,yA-10],[RX2,yA+70],[RX2+(mob?0:5),(yA+G.b)/2+30],[RX2-(mob?0:3),G.b-40],[B.r+60,B.cy+20],[B.r+4,B.cy]],ma,mob?110:150)));
-d.push(sm(org([[S.x,S.y],[S.x-22,S.y+45],[S.x-(S.x-LX2)*.45,yA-55],[LX2+18,yA-20],[LX2,yA+55],[LX2-(mob?0:4),(yA+G.b)/2-20],[LX2+(mob?0:2),G.b-60],[B.l-70,B.cy+12],[B.l-4,B.cy]],ma,mob?110:150)));
+const d=[];
+d.push(`M${S.x},${S.y} C${S.x+30},${S.y+170} ${RX},${yA-150} ${RX},${yA+40} L${RX},${yA+60} C${RX},${(yA+G.b)/2-80} ${RX-(mob?0:6)},${(yA+G.b)/2+60} ${RX},${G.b-60} L${RX},${G.b-30} C${RX},${B.cy} ${B.r+70},${B.cy} ${B.r+4},${B.cy}`);
+d.push(`M${S.x},${S.y} C${S.x-20},${yA+10} ${LX+(mob?0:40)},${yA-30} ${LX},${yA+110} C${LX},${(yA+G.b)/2-40} ${LX+(mob?0:7)},${(yA+G.b)/2+40} ${LX},${G.b-80} L${LX},${G.b-30} C${LX},${B.cy} ${B.l-70},${B.cy} ${B.l-4},${B.cy}`);
 const top=Math.min(...T.map(t=>t.t)),bot=Math.max(...T.map(t=>t.b));
-T.filter(t=>Math.abs(t.t-top)<4).forEach(t=>{const R2=t.cx>mid,x=R2?RX2:LX2,sg=R2?-1:1,tx=t.l+t.w*(.3+rnd()*.4),yy=gy+J(mob?2:5);d.push(sm([[x,gy-40-rnd()*40],[x+sg*14,yy-2],[(x+tx)/2+J(18),yy+J(5)],[tx-sg*16,yy+3],[tx,t.t+12]]))});
-T.forEach(a=>{const n=T.filter(b=>Math.abs(b.cx-a.cx)<4&&b.t>a.b).sort((x,y)=>x.t-y.t)[0];if(n){const x=a.l+a.w*(.2+rnd()*.6);d.push(sm([[x,a.b-12],[x+J(5),(a.b+n.t)/2],[x+J(a.w*.1),n.t+12]]))}});
-T.filter(t=>Math.abs(t.b-bot)<4).forEach(t=>{const L=t.cx<mid,ex=L?B.l-4:B.r+4,sx=t.l+t.w*(.3+rnd()*.4);d.push(sm([[sx,t.b-12],[sx+J(10),(t.b+B.cy)/2+J(8)],[(sx+ex)/2+J(16),B.cy+6+J(6)],[ex,B.cy]]))});
-for(let i=0;i<(mob?3:6);i++){const y=yA+80+rnd()*(G.b-yA-160);if(i%2)twig(RX2,y,1);else twig(LX2,y,-1)}
-tw.forEach(p=>d.push(p));
+T.filter(t=>Math.abs(t.t-top)<4).forEach(t=>{const x=t.cx>mid?RX:LX,sg=t.cx>mid?-1:1;d.push(`M${x},${gy-50} C${x},${gy} ${x+sg*24},${gy} ${x+sg*40},${gy} L${t.cx-sg*24},${gy} Q${t.cx},${gy} ${t.cx},${t.t+12}`)});
+T.forEach(a=>{const n=T.filter(b=>Math.abs(b.cx-a.cx)<4&&b.t>a.b).sort((x,y)=>x.t-y.t)[0];if(n)d.push(`M${a.cx},${a.b-12} L${n.cx},${n.t+12}`)});
+T.filter(t=>Math.abs(t.b-bot)<4).forEach(t=>{const L=t.cx<mid,ex=L?B.l-4:B.r+4;d.push(`M${t.cx},${t.b-12} C${t.cx},${B.cy} ${L?ex-60:ex+60},${B.cy} ${ex},${B.cy}`)});
 d.forEach(p=>{const bg=document.createElementNS(NS,"path");bg.setAttribute("d",p);bg.setAttribute("class","rl-bg");sv.appendChild(bg);const g=document.createElementNS(NS,"path");g.setAttribute("d",p);g.setAttribute("class","rl-ln");sv.appendChild(g);const L=g.getTotalLength(),bb=g.getBBox();g.style.strokeDasharray=L;g.style.strokeDashoffset=L;P.push({g,L,y0:bb.y,y1:bb.y+bb.height})});draw()}
 const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function draw(){const v=scrollY+innerHeight*.72;let done=true;P.forEach(p=>{let k=rm?1:Math.max(0,Math.min(1,(v-p.y0)/Math.max(1,p.y1-p.y0)));if(k<1)done=false;p.g.style.strokeDashoffset=p.L*(1-k)});btn.classList.toggle("lit",done&&P.length>0)}
