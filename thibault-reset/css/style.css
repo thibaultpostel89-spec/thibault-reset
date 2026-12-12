@@ -3201,3 +3201,6 @@ figure.pillar-visual { margin: 0; }
 /* anchors land below the fixed header */
 section[id] { scroll-margin-top: 150px; }
 @media (max-width: 900px) { section[id] { scroll-margin-top: 85px; } }
+#program-cards { scroll-margin-top: 190px; }
+@media (max-width: 900px) { #program-cards { scroll-margin-top: 110px; } }
+.bio-block strong { font-weight: 700; color: var(--text); }
