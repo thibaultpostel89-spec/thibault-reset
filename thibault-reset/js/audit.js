@@ -460,6 +460,8 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
     body.appendChild(err);
 
     root.querySelector('.audit-back').disabled = idx === 0;
+    root.querySelector('.audit-restart').style.display =
+      (idx > 0 || Object.keys(answers).length) ? '' : 'none';
     var next = root.querySelector('.audit-next');
     next.textContent = idx === active.length - 1 ? 'See my results' : 'Next';
   }
@@ -561,7 +563,12 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
   function finish() {
     var scores = computeScores();
     renderResults(scores, 'sending');
-    submit(scores).then(function () {
+    var sending = submit(scores);
+    /* the request is built: wipe saved AND in-memory answers so the next run starts blank */
+    clear();
+    answers = {};
+    idx = 0;
+    sending.then(function () {
       renderResults(scores, 'sent');
     }).catch(function () {
       renderResults(scores, 'failed');
@@ -716,7 +723,19 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
       }
     }
     body.appendChild(cta);
+    root.querySelector('.audit-restart').style.display = 'none';
     clear();
+  }
+
+  /* Start the current version again from question 1, forgetting saved answers. */
+  function restart() {
+    clear();
+    answers = {};
+    idx = 0;
+    root.querySelector('.audit-nav').style.display = '';
+    render();
+    var b = root.querySelector('.audit-body');
+    if (b) b.scrollTop = 0;
   }
 
   /* ---------- shell ---------- */
@@ -730,6 +749,7 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
           '<div class="audit-headline">' +
             '<span class="audit-title">Human Performance Audit</span>' +
             '<span class="audit-step"></span>' +
+            '<button class="audit-restart" type="button">&#8635; Start over</button>' +
           '</div>' +
           '<button class="audit-close" type="button" aria-label="Close">&times;</button>' +
           '<div class="audit-bar"><div class="audit-bar-fill"></div></div>' +
@@ -743,6 +763,7 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
     document.body.appendChild(root);
 
     root.querySelector('.audit-close').onclick = close;
+    root.querySelector('.audit-restart').onclick = restart;
     root.querySelector('.audit-back').onclick = back;
     root.querySelector('.audit-next').onclick = next;
     /* deliberately no click-outside-to-close */
