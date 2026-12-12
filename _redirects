@@ -1,4 +1,16 @@
 # Root has no homepage yet — redirect to the main site
 /  /thibault-reset/  302
-/thibault-reset/method/*     /thibault-reset/autonomic-nervous-system-regulation/:splat     301!
-/thibault-reset/fr/method/*  /thibault-reset/fr/autonomic-nervous-system-regulation/:splat  301!
+/fr/  /thibault-reset/fr/  302
+/thibault-reset/method/*     /autonomic-nervous-system-regulation/:splat     301!
+/thibault-reset/fr/method/*  /fr/autonomic-nervous-system-regulation/:splat  301!
+
+# 12/12/2026: pages moved from /thibault-reset/ to the domain root
+/thibault-reset/about/*  /about/:splat  301!
+/thibault-reset/programs/*  /programs/:splat  301!
+/thibault-reset/workshops/*  /workshops/:splat  301!
+/thibault-reset/autonomic-nervous-system-regulation/*  /autonomic-nervous-system-regulation/:splat  301!
+/thibault-reset/fr/about/*  /fr/about/:splat  301!
+/thibault-reset/fr/programs/*  /fr/programs/:splat  301!
+/thibault-reset/fr/workshops/*  /fr/workshops/:splat  301!
+/thibault-reset/fr/autonomic-nervous-system-regulation/*  /fr/autonomic-nervous-system-regulation/:splat  301!
+/thibault-reset/audit/*  /audit/:splat  301!
