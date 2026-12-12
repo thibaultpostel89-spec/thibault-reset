@@ -331,7 +331,7 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
   /* ---------- persistence ---------- */
   function save() {
     try {
-      localStorage.setItem(STORE, JSON.stringify({ a: answers, i: idx, m: mode }));
+      localStorage.setItem(STORE, JSON.stringify({ a: answers, i: idx, m: mode, t: Date.now() }));
     } catch (e) {}
   }
   function load() {
@@ -339,6 +339,12 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
       var raw = localStorage.getItem(STORE);
       if (!raw) return null;
       var d = JSON.parse(raw);
+      /* an unfinished audit is forgotten after 24 h (older saves had no time stamp: forget them too) */
+      if (!d.t || Date.now() - d.t > 24 * 60 * 60 * 1000) {
+        localStorage.removeItem(STORE);
+        answers = {}; idx = 0;
+        return null;
+      }
       answers = d.a || {};
       idx = typeof d.i === 'number' ? d.i : 0;
       return d.m || null;
