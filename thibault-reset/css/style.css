@@ -3178,3 +3178,22 @@ figure.pillar-visual { margin: 0; }
 .deal-line strong { color: #fff; }
 .dark-hero .deal-line { margin-top: 26px; }
 @media (max-width: 600px) { .deal-line { font-size: 14px; transform: rotate(-1.5deg); } .first-more-btn { width: 100%; } }
+
+/* Floating pill nav (Soma Roots): logo -> soma-roots.com home, text -> RESET home */
+.site-nav { top: 0; background: transparent; backdrop-filter: none; border-bottom: 0; padding: 12px 14px; pointer-events: none; }
+.site-nav .nav-inner, .site-nav .nav-mobile { pointer-events: auto; }
+.nav-inner { padding: 8px 22px; background: rgba(243, 238, 228, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(176, 141, 87, 0.28); border-radius: 18px; box-shadow: 0 8px 30px rgba(74, 59, 44, 0.08); }
+.nav-logo-home, .nav-logo-text-link { display: flex; color: inherit; }
+.nav-logo-home .nav-logo-icon { width: 62px; transition: transform .4s; }
+.nav-logo-home:hover .nav-logo-icon { transform: rotate(-6deg); }
+.nav-logo-text-link:hover .nav-logo-title { color: var(--gold); }
+.nav-logo-title { font-size: 22px; }
+.nav-logo-sub { font-size: 16px; }
+.site-nav.mobile-open .nav-mobile { max-width: 1180px; margin: 8px auto 0; border: 1px solid var(--border); border-radius: 16px; }
+@media (max-width: 768px) {
+  .site-nav { top: 0; padding: 8px 10px; }
+  .nav-inner { padding: 6px 14px; }
+  .nav-logo-home .nav-logo-icon { width: 46px; }
+  .nav-logo-title { font-size: 18px; }
+  .nav-logo-sub { font-size: 13px; }
+}
