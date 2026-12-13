@@ -3341,3 +3341,6 @@ main>section.video-hero:first-child>.container{padding-top:56px}
 .pg-call{width:100%;padding:12px 14px;border-radius:99px;border:1.5px dashed #E1C88B;background:none;color:#fff;font:800 15px var(--font-sans,Manrope,sans-serif);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
 .pg-free{background:#E1C88B;color:#302B27;font-size:12px;padding:3px 8px;border-radius:6px;transform:rotate(-4deg)}
 @media(max-width:900px){.pg-grid{grid-template-columns:1fr}.pg-side{position:static}.pg-d{padding:18px}.pg-e{flex:1 1 100%}}
+
+/* menu caché au défilement vers le bas (ordinateur) */
+.site-nav{transition:transform .35s ease,opacity .35s ease}.site-nav.nv-hide{transform:translateY(-130%);opacity:0;pointer-events:none}
