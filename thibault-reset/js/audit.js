@@ -705,7 +705,7 @@ var BLUEPRINT_URL = 'https://wa.me/33613741584?text=' +
           '<div class="audit-choice">' +
             '<div class="audit-pick">' +
               '<p class="audit-pick-price">Free</p>' +
-              '<p class="audit-pick-name">30-minute call</p>' +
+              '<p class="audit-pick-name">5–10 minute call</p>' +
               '<p class="audit-pick-desc">We go through your scores together, identify what matters ' +
               'most, and leave you with a clear next step you can apply on your own.</p>' +
               '<a class="btn btn-gold-outline" href="' + CALENDLY_URL + '" target="_blank" rel="noopener">Book your free call</a>' +
