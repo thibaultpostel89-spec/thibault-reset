@@ -47,7 +47,6 @@ var css='@media(min-width:769px){'+
 '@media(max-width:380px){.rs-snd{margin-right:2px!important}.site-nav .nav-inner{padding-left:10px!important;padding-right:10px!important}.site-nav .nav-logo-home .nav-logo-icon{width:38px!important}.site-nav .nav-logo-title{font-size:18px!important}.site-nav .nav-logo-sub{font-size:10.5px!important}.rs-r{margin-right:4px}.rs-seg a{padding:3px 6px}}';
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 var r=document.createElement('div');r.className='rs-r';r.id='rsR';
-var pg=document.createElement('a');pg.className='rs-menu rs-pg';pg.href=fr?'/thibault-reset/fr/programs/':'/thibault-reset/programs/';pg.textContent='Programme';pg.style.textDecoration='none';r.appendChild(pg);
 var lg=links.querySelector('.nav-lang');
 if(lg){var sg=document.createElement('span');sg.className='rs-seg';sg.setAttribute('role','group');sg.setAttribute('aria-label',fr?'Langue':'Language');
  var me=document.createElement('a');me.href=location.pathname;me.textContent=fr?'FR':'EN';me.className='on';me.setAttribute('aria-current','true');me.setAttribute('hreflang',fr?'fr':'en');
