@@ -1,0 +1,96 @@
+{
+  "source": "Liste fournie par Thibault, 13/12/2026",
+  "lieu": "Lisbonne et alentours",
+  "ateliers": [
+    {
+      "emoji": "🐕",
+      "nom": "Balade avec des chiens de refuge",
+      "budget": "Gratuit"
+    },
+    {
+      "emoji": "🌳",
+      "nom": "Bain de forêt",
+      "budget": "Gratuit en autonomie"
+    },
+    {
+      "emoji": "🥾",
+      "nom": "Randonnée en nature",
+      "budget": "Gratuit"
+    },
+    {
+      "emoji": "🌊",
+      "nom": "Bain froid dans l'océan",
+      "budget": "Gratuit"
+    },
+    {
+      "emoji": "🤸",
+      "nom": "Acroyoga en plein air",
+      "budget": "Gratuit entre amis"
+    },
+    {
+      "emoji": "🧘",
+      "nom": "Breathwork en autonomie",
+      "budget": "Gratuit"
+    },
+    {
+      "emoji": "🫂",
+      "nom": "Authentic Relating",
+      "budget": "0–20 €"
+    },
+    {
+      "emoji": "💬",
+      "nom": "Circling",
+      "budget": "10–25 €"
+    },
+    {
+      "emoji": "💃",
+      "nom": "Biodanza",
+      "budget": "10–25 €"
+    },
+    {
+      "emoji": "🪩",
+      "nom": "Ecstatic Dance",
+      "budget": "15–25 €"
+    },
+    {
+      "emoji": "🎶",
+      "nom": "Sound Healing",
+      "budget": "15–30 €"
+    },
+    {
+      "emoji": "🌱",
+      "nom": "Cueillette sauvage guidée",
+      "budget": "15–35 €"
+    },
+    {
+      "emoji": "🥁",
+      "nom": "Cercle de tambours",
+      "budget": "0–20 €"
+    },
+    {
+      "emoji": "🍫",
+      "nom": "Cérémonie cacao",
+      "budget": "20–35 €"
+    },
+    {
+      "emoji": "🧘",
+      "nom": "TRE en groupe",
+      "budget": "15–30 €"
+    },
+    {
+      "emoji": "🔥",
+      "nom": "Thérapie par contraste",
+      "budget": "20–40 €"
+    },
+    {
+      "emoji": "♨️",
+      "nom": "Sauna Aufguss",
+      "budget": "20–40 €"
+    },
+    {
+      "emoji": "🐶",
+      "nom": "Puppy Yoga",
+      "budget": "Environ 35 €"
+    }
+  ]
+}
