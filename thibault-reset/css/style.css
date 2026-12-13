@@ -3242,3 +3242,11 @@ body{background:#515A47;color:#FFFFFF}
 .video-hero .hero-video{filter:brightness(0.95)}
 .video-hero-shade{background:radial-gradient(ellipse 60% 78% at 18% 55%,rgba(20,17,14,.6) 0%,rgba(20,17,14,.35) 55%,rgba(20,17,14,0) 100%)}
 @media (max-width:900px){.video-hero-shade{background:linear-gradient(180deg,rgba(20,17,14,.2) 0%,rgba(20,17,14,.45) 45%,rgba(20,17,14,.65) 100%)}}
+
+/* Menu flottant par-dessus la 1re section (plus de bande verte au-dessus) */
+.site-nav{position:fixed!important;top:0;left:0;right:0;background:transparent!important;z-index:100}
+main>section:first-child:not(.video-hero){border-top:100px solid transparent}
+@media (max-width:768px){main>section:first-child:not(.video-hero){border-top:76px solid transparent}}
+main>section.video-hero:first-child>.container{padding-top:56px}
+@media (max-width:768px){main>section.video-hero:first-child>.container{padding-top:44px}}
+@media (max-width:768px){section.hero#top .hero-content{padding-top:64px}}

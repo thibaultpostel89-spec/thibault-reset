@@ -309,7 +309,7 @@ body.on-intuition .fgl .g-intuition,body.on-calme .fgl .g-calme,body.on-focus .f
 .th .eyebrow{color:#C6D9A5!important}
 .th h1 em{color:#E1C88B!important}
 .th .btn-hero{color:#302B27!important}
-</style></head><body>
+.other{margin-top:72px!important;padding-top:8px}.ot-ph{width:104px;height:104px;border-radius:50%;background:url(/thibault-reset/images/objects/thibault-portrait.jpg) center 20%/cover;outline:3px solid #E1C88B;outline-offset:4px;margin-bottom:10px}.ph2{width:168px!important;height:168px!important}@media(max-width:760px){.other{margin-top:56px!important}.ot-ph{width:92px;height:92px}.ph2{width:136px!important;height:136px!important}}</style></head><body>
 <style id="srw-css">
 #srw{position:fixed;inset:0;z-index:9000;display:none;color:#fff;font-family:Manrope,sans-serif;background:#2f3828;overflow:hidden}
 html.srw-on #srw{display:block}html.srw-on,html.srw-on body{overflow:hidden!important}
@@ -529,7 +529,7 @@ var v=root.querySelector('.w-vid');if(v&&v.dataset.src&&!matchMedia('(prefers-re
 <div class="pw" role="button" tabindex="0" data-theme="Relations" data-goal="Me reconnecter aux autres"><div class="ic"><svg width="42" height="42" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="9" r="3"/><circle cx="15" cy="9" r="3"/><path d="M2 19c1-4 9-4 10 0M10 19c1-4 9-4 10 0"/></svg></div><small>Relations</small><b>Me reconnecter aux autres</b><span class="arr">→</span><span class="tapfx"></span></div>
 <div class="pw" role="button" tabindex="0" data-theme="Intuition" data-goal="Écouter mon corps"><div class="ic"><svg width="42" height="42" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3c4 4 4 12 0 16M11 3c-4 4-4 12 0 16M3 11h16"/></svg></div><small>Intuition</small><b>Écouter mon corps</b><span class="arr">→</span><span class="tapfx"></span></div>
 </div>
-<div class="other"><span>Autre chose en tête ?</span><a class="btn btn-o" href="https://calendly.com/thibault-postel89/new-meeting" target="_blank" rel="noopener">Réserver un appel avec Thibault</a></div>
+<div class="other"><div class="ot-ph" role="img" aria-label="Thibault Postel"></div><span>Autre chose en tête ?</span><a class="btn btn-o" href="https://calendly.com/thibault-postel89/new-meeting" target="_blank" rel="noopener">Réserver un appel avec Thibault</a></div>
 </div></section><section class="how rel"><div class="wrap">
 <div class="sec-h"><div class="eyebrow">Ton système nerveux</div><h2>Ce qu'on va travailler<br>ensemble</h2><p>Addiction, stress, sommeil, concentration : très souvent, c'est un système nerveux déréglé. Ton programme part de là.</p></div>
 <div class="nerve" id="nerve"><svg class="nv-svg" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true"><path class="nv-bg" d="M500,0 C500,50 380,40 380,100 C380,200 620,200 620,300 C620,400 380,400 380,500 C380,600 620,600 620,700 C620,760 500,770 500,800"/><path class="nv-ln" id="nvln" d="M500,0 C500,50 380,40 380,100 C380,200 620,200 620,300 C620,400 380,400 380,500 C380,600 620,600 620,700 C620,760 500,770 500,800"/></svg><div class="nv-m" aria-hidden="true"><span></span></div><div class="nv-it nv-l" style="top:12.5%" data-at="0.065"><span class="nv-dot"></span><i>01</i><b>Du sympathique au parasympathique</b><span class="nv-tx">Une respiration lente et régulière aide le corps à passer du système sympathique (alerte) au système parasympathique (repos).</span></div><div class="nv-it nv-r" style="top:37.5%" data-at="0.315"><span class="nv-dot"></span><i>02</i><b>Tolérance au CO₂</b><span class="nv-tx">Mieux tolérer le CO₂ aide à respirer plus calmement et à moins s'emballer face au stress.</span></div><div class="nv-it nv-l" style="top:62.5%" data-at="0.565"><span class="nv-dot"></span><i>03</i><b>Variabilité cardiaque (VFC)</b><span class="nv-tx">Une VFC plus élevée est associée à plus de calme et de résilience. On la mesure et on l'entraîne en biofeedback.</span></div><div class="nv-it nv-r" style="top:87.5%" data-at="0.815"><span class="nv-dot"></span><i>04</i><b>Tonus vagal</b><span class="nv-tx">Les expirations longues activent la réponse de détente, à laquelle participe le nerf vague.</span></div></div>
@@ -596,7 +596,7 @@ lbs.forEach(l=>{l.onmouseenter=()=>on(l.dataset.g);l.onmouseleave=()=>{document.
 // grow-in animation
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.fgl .b').forEach((p,i)=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.setProperty('--l',L);p.style.animation=`grow 1.6s ${(i%40)*0.02}s ease-out both`})}
 </script><script>
-(()=>{const t=document.querySelector('.mq .track');if(!t)return;let paused=false,down=false,sx=0,sl=0,moved=false;
+(()=>{const t=document.querySelector('.mq .track');if(!t)return;const orig=[...t.children];for(let k=0;k<2;k++)orig.forEach(n=>{const c=n.cloneNode(true);c.setAttribute('aria-hidden','true');t.appendChild(c)});const H=()=>orig.length*(orig[0].offsetWidth+12);requestAnimationFrame(()=>{t.scrollLeft=H()});t.addEventListener('scroll',()=>{const h=H();if(t.scrollLeft<h*0.5){t.scrollLeft+=h;sl+=h}else if(t.scrollLeft>h*1.5){t.scrollLeft-=h;sl-=h}},{passive:true});let paused=false,down=false,sx=0,sl=0,moved=false;
 const step=()=>t.querySelector('.ex2').offsetWidth+12;
 document.querySelectorAll('.mqa button').forEach(b=>b.onclick=()=>{paused=true;t.scrollBy({left:step()*2*b.dataset.d,behavior:'smooth'});setTimeout(()=>paused=false,4000)});
 t.addEventListener('mouseenter',()=>paused=true);t.addEventListener('mouseleave',()=>{paused=false;down=false;t.classList.remove('drag')});
@@ -604,7 +604,7 @@ t.addEventListener('touchstart',()=>{paused=true},{passive:true});t.addEventList
 t.addEventListener('mousedown',e=>{down=true;moved=false;sx=e.pageX;sl=t.scrollLeft;t.classList.add('drag')});
 window.addEventListener('mouseup',()=>{down=false;t.classList.remove('drag')});
 t.addEventListener('mousemove',e=>{if(!down)return;const dx=e.pageX-sx;if(Math.abs(dx)>3)moved=true;t.scrollLeft=sl-dx});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let acc=0;setInterval(()=>{if(paused||down)return;acc+=0.5;if(acc>=1){const max=t.scrollWidth-t.clientWidth;if(t.scrollLeft>=max-1){t.scrollTo({left:0,behavior:'smooth'})}else{t.scrollLeft+=Math.floor(acc)}acc=0}},30)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let acc=0;setInterval(()=>{if(paused||down)return;acc+=0.5;if(acc>=1){t.scrollLeft+=Math.floor(acc);acc=0}},30)}
 })();
 </script><script>
 (()=>{const f=document.getElementById('fnav'),m=document.getElementById('fnm');
