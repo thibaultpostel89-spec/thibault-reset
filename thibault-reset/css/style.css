@@ -3267,3 +3267,20 @@ main>section.video-hero:first-child>.container{padding-top:56px}
 /* petits textes lisibles */
 .float-hint,.orbit-hint,.footer-links a,.footer-legal,.footer-copy,.discovery-desc,.discovery-microline,.offer-microline,.lever-card p,.lever-list li,.ladder-step.is-later,.ladder-step.is-later *{opacity:1!important;color:#FFFFFF}
 :is(.bg-alt,.bg-dark) .float-object{background:#3B4532!important;border:1px solid rgba(255,255,255,.22)!important}
+.deal-pair{justify-content:center;width:100%}
+.deal-pair.deal-left{justify-content:flex-start}
+/* avantages atelier, version visuelle */
+.perks.pv{text-align:center;padding:48px 36px}
+.pv .perks-title{margin-bottom:34px}
+.pv-flow{display:flex;align-items:stretch;justify-content:center;gap:14px;flex-wrap:nowrap}
+.pv-st{flex:1 1 0;max-width:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:24px 14px;border-radius:20px;background:#48543F;border:1px solid rgba(255,255,255,.22)}
+.pv-ic{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(198,217,165,.14);color:#C6D9A5;margin-bottom:4px}
+.pv-st b{font-size:17px;color:#fff}
+.pv-st small{font-size:14px;color:#fff;line-height:1.35}
+.pv-ar{display:flex;align-items:center;color:#E1C88B}
+.pv-win{background:#E1C88B;border-color:#E1C88B}
+.pv-win .pv-big{font-family:var(--font-serif,'DM Serif Display',serif);font-size:44px;line-height:1;color:#302B27}
+.pv-win s{color:#302B27;opacity:.75;font-size:16px}
+.pv-win small{color:#302B27!important;font-weight:600}
+.pv-note{margin-top:22px;font-size:14px;color:#fff}
+@media(max-width:760px){.perks.pv{padding:34px 18px}.pv-flow{flex-wrap:wrap}.pv-st{flex:1 1 40%;max-width:none}.pv-ar{display:none}.pv-win .pv-big{font-size:38px}}
