@@ -1,0 +1,37 @@
+/* Pages RESET : barre de boutons en bas (comme l'accueil Soma Roots), fenêtre flottante « Crée ton programme »,
+   et sur mobile menu qui se réduit au logo quand on descend. */
+(function(){
+var d=document,fr=(d.documentElement.lang||'').slice(0,2)==='fr',home=fr?'/':'/en/';
+var T=fr?{c:'Crée ton programme de coaching',a:'Réserver un appel',x:'Fermer'}:{c:'Create your coaching programme',a:'Book a call',x:'Close'};
+var st=d.createElement('style');st.textContent=
+'.rs-stk{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:90;display:flex;gap:8px;align-items:center;background:rgba(243,238,228,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(74,59,44,.14);border-radius:99px;padding:7px;box-shadow:0 10px 30px rgba(74,59,44,.18);white-space:nowrap}'+
+'.rs-stk button{font:700 15px Manrope,sans-serif;border-radius:99px;padding:13px 22px;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s,transform .2s;line-height:1.2}'+
+'.rs-stk .rs-p{background:#4A3B2C;color:#fff;border:0}.rs-stk .rs-p:hover{background:transparent;color:#4A3B2C;box-shadow:inset 0 0 0 1.5px #4A3B2C;transform:translateY(-1px)}'+
+'.rs-stk .rs-o{background:transparent;color:#4A3B2C;border:1.5px solid #4A3B2C;padding:11.5px 20px}.rs-stk .rs-o:hover{background:#4A3B2C;color:#fff;transform:translateY(-1px)}'+
+'@media(max-width:700px){.rs-stk{width:calc(100% - 20px);bottom:10px}.rs-stk button{flex:1;font-size:13.5px;padding:12px 10px;white-space:normal}.rs-stk .rs-o{flex:.7}body{padding-bottom:84px}}'+
+'.rs-fr{position:fixed;inset:0;z-index:200;display:none}.rs-fr.on{display:block}.rs-fr iframe{width:100%;height:100%;border:0;background:transparent}html.rs-lock,html.rs-lock body{overflow:hidden}'+
+'@media(max-width:768px){.site-nav .nav-inner{transition:max-width .4s ease,padding .4s ease;max-width:640px;margin-left:auto;margin-right:auto}'+
+'.site-nav.rs-mini .nav-inner{max-width:70px;padding:6px;justify-content:center;cursor:pointer}'+
+'.site-nav.rs-mini .nav-inner>*:not(.nav-logo),.site-nav.rs-mini .nav-logo-text-link{display:none!important}.site-nav.rs-mini .nav-logo{gap:0}'+
+'.site-nav.rs-mini .nav-logo-icon{width:52px!important}}';
+d.head.appendChild(st);
+/* fenêtre flottante */
+var fr2=d.createElement('div');fr2.className='rs-fr';d.body.appendChild(fr2);
+function openF(q){fr2.innerHTML='<iframe title="Soma Roots" src="'+home+'?embed=1&'+q+'"></iframe>';fr2.classList.add('on');d.documentElement.classList.add('rs-lock')}
+function closeF(){fr2.classList.remove('on');fr2.innerHTML='';d.documentElement.classList.remove('rs-lock')}
+addEventListener('message',function(e){if(e.origin===location.origin&&e.data==='sr-close')closeF()});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&fr2.classList.contains('on'))closeF()});
+/* barre du bas */
+var b=d.createElement('div');b.className='rs-stk';b.innerHTML='<button type="button" class="rs-p">'+T.c+'</button><button type="button" class="rs-o">'+T.a+'</button>';
+d.body.appendChild(b);
+b.querySelector('.rs-p').onclick=function(){openF('creer=1')};
+b.querySelector('.rs-o').onclick=function(){openF('appel=1')};
+/* mobile : menu réduit au logo quand on descend */
+var nav=d.querySelector('.site-nav');if(!nav)return;
+var last=scrollY,mq=matchMedia('(max-width:768px)');
+addEventListener('scroll',function(){var y=scrollY;
+ if(!mq.matches||nav.classList.contains('mobile-open')){nav.classList.remove('rs-mini');last=y;return}
+ if(y>last+6&&y>120)nav.classList.add('rs-mini');else if(y<last-6||y<120)nav.classList.remove('rs-mini');
+ last=y},{passive:true});
+nav.addEventListener('click',function(e){if(nav.classList.contains('rs-mini')){e.preventDefault();e.stopPropagation();nav.classList.remove('rs-mini')}},true);
+})();
