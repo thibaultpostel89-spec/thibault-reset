@@ -3201,3 +3201,34 @@ figure.pillar-visual { margin: 0; }
 /* ===== CTA : forme pilule de l'accueil, couleurs dorées d'origine ===== */
 .btn{border-radius:999px;transition:background .3s ease,color .3s ease,border-color .3s ease,transform .2s ease}
 .btn:hover{transform:translateY(-1px)}
+
+/* ============================================================
+   Palette sauge & ambre (comme l'accueil Soma Roots, 13/12)
+   ============================================================ */
+:root{--bg:#302B27;--bg-alt:#3a342e;--text:#F5EFE6;--text-secondary:#CFC6B8;--gold:#E1C88B;--gold-light:#E1C88B;--brown-deep:#252120;--border:#6a5f53;--cream:#F5EFE6;--white:#5D5349;--sage:#C6D9A5;--text-primary:#F5EFE6}
+body{background:#302B27;color:#F5EFE6}
+.pacer-label,.tm-label strong,.first-title,.first-card h3,.ws-teaser-title{color:var(--text)}
+.ladder-step.is-used,.team-card,.tool-card{background:#5D5349;color:#F5EFE6}
+.btn-gold{background:var(--sage);border-color:var(--sage);color:#302B27}
+.btn-gold:hover{background:transparent;color:var(--sage);border-color:var(--sage)}
+.btn-gold-outline{background:transparent;color:var(--sage);border-color:var(--sage)}
+.btn-gold-outline:hover{background:var(--sage);color:#302B27;border-color:var(--sage)}
+/* Menu clair, texte foncé */
+.site-nav{--text:#302B27;--text-secondary:#5d5349;--gold:#5E7A45;--gold-light:#5E7A45;--border:rgba(48,43,39,.18);--cream:#302B27}
+.nav-inner,.site-nav.mobile-open .nav-mobile{background:rgba(247,242,234,.94);border-color:rgba(48,43,39,.12);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.nav-mobile{background:#F7F2EA}
+.site-nav .btn-gold{background:#302B27;border-color:#302B27;color:#F7F2EA}
+.site-nav .btn-gold:hover{background:transparent;color:#302B27;border-color:#302B27}
+.site-nav .btn-gold-outline{color:#302B27;border-color:#302B27}
+.site-nav .btn-gold-outline:hover{background:#302B27;color:#F7F2EA}
+.bubble-answer{background:#5D5349;color:#F5EFE6}
+.promo-panel,.first-step-panel,#experience .first-step-panel,.ws-teaser{background:#3a342e}
+.promo-ico,.bg-alt .idea,.first-card{background:#5D5349}
+.first-card-dark,.path-card-dark{background:#252120}
+.tool-card,.tool-body .tool-use{color:#F5EFE6}
+.photo-placeholder-box .photo-tag{color:rgba(245,239,230,.6)}
+.section-subtitle-onlight{color:var(--text-secondary);opacity:1}
+@media (min-width:761px){.tm-label strong{color:#302B27}.tm-label span{color:#5d5349}}
+.qual-badge{background:#F5EFE6;border-radius:14px;padding:8px 14px}
+.bubble-me{background:var(--sage);color:#302B27}
+.tool-img{background:#F5EFE6}
