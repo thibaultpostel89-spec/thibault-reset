@@ -48,6 +48,13 @@ document.addEventListener('DOMContentLoaded', () => {
         ? '<svg width="24" height="24"><use href="#icon-close"></use></svg>'
         : '<svg width="24" height="24"><use href="#icon-menu"></use></svg>';
     });
+    // close the mobile menu when tapping anywhere outside it
+    document.addEventListener('click', (e) => {
+      if (!nav.classList.contains('mobile-open') || e.composedPath().includes(nav)) return;
+      nav.classList.remove('mobile-open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.innerHTML = '<svg width="24" height="24"><use href="#icon-menu"></use></svg>';
+    });
     document.querySelectorAll('#navMobile a').forEach(link => {
       link.addEventListener('click', () => {
         nav.classList.remove('mobile-open');
