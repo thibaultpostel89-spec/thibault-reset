@@ -1,0 +1,92 @@
+<!-- Sections retirées de /thibault-reset/programs/ le 13/12/2026 (tableau comparatif #compare + offres #choose). Pour les remettre : recoller avant la section #faq. -->
+<section class="section pillar-section bg-light" id="compare">
+  <div class="container">
+    <h2 class="section-title">Compare the programs</h2>
+    <div class="cmp-table-wrap"><table class="cmp-table"><thead><tr><td></td><th scope="col">RESET Blueprint</th><th scope="col">RESET 12</th><th scope="col">RESET Full Immersion</th></tr></thead><tbody><tr><th scope="row">Duration</th><td>One-off</td><td>12 weeks</td><td>12 weeks</td></tr><tr><th scope="row">Format</th><td>Written plan + 1-hour call</td><td>Online</td><td>Hybrid: online + in person in Lisbon</td></tr><tr><th scope="row">Sessions</th><td>1 call of 1 hour</td><td>12 live sessions &middot; 12 modules</td><td>12 live sessions &middot; 12 modules, plus 4 gym &amp; sauna sessions, 2 contrast therapy sessions, 1 optional Hap&eacute; ceremony</td></tr><tr><th scope="row">Personal support</th><td>Your 9 scores explained in writing, protocols for your bottleneck</td><td>One-to-one coaching &middot; 120 min on-call support</td><td>One-to-one coaching &middot; 120 min on-call support</td></tr><tr><th scope="row">Equipment</th><td>&mdash;</td><td>HeartMath&reg; Inner Balance + Breathing Box, yours to keep</td><td>HeartMath&reg; Inner Balance + Breathing Box, yours to keep</td></tr><tr><th scope="row">Assessment</th><td>Full 55-question assessment</td><td>Free audit to start</td><td>Free audit to start</td></tr><tr><th scope="row">Price</th><td>&euro;80<br><small>&euro;60 after a workshop</small></td><td>&euro;890<br><small>&minus;12% after a workshop</small></td><td>&euro;1,980<br><small>&minus;12% after a workshop</small></td></tr><tr><th scope="row">Payment</th><td>One-off. Credited back if you join RESET 12 within 30 days</td><td>Or 3 payments of &euro;297. &euro;290 deposit, stop after 2 sessions if it&rsquo;s not for you</td><td>Or 3 payments of &euro;660. &euro;490 deposit, stop after 2 sessions if it&rsquo;s not for you</td></tr></tbody></table></div>
+    <div class="cmp-cards"><div class="cmp-card"><h3>RESET Blueprint</h3><dl><div><dt>Duration</dt><dd>One-off</dd></div><div><dt>Format</dt><dd>Written plan + 1-hour call</dd></div><div><dt>Sessions</dt><dd>1 call of 1 hour</dd></div><div><dt>Personal support</dt><dd>Your 9 scores explained in writing, protocols for your bottleneck</dd></div><div><dt>Equipment</dt><dd>&mdash;</dd></div><div><dt>Assessment</dt><dd>Full 55-question assessment</dd></div><div><dt>Price</dt><dd>&euro;80<br><small>&euro;60 after a workshop</small></dd></div><div><dt>Payment</dt><dd>One-off. Credited back if you join RESET 12 within 30 days</dd></div></dl></div><div class="cmp-card"><h3>RESET 12</h3><dl><div><dt>Duration</dt><dd>12 weeks</dd></div><div><dt>Format</dt><dd>Online</dd></div><div><dt>Sessions</dt><dd>12 live sessions &middot; 12 modules</dd></div><div><dt>Personal support</dt><dd>One-to-one coaching &middot; 120 min on-call support</dd></div><div><dt>Equipment</dt><dd>HeartMath&reg; Inner Balance + Breathing Box, yours to keep</dd></div><div><dt>Assessment</dt><dd>Free audit to start</dd></div><div><dt>Price</dt><dd>&euro;890<br><small>&minus;12% after a workshop</small></dd></div><div><dt>Payment</dt><dd>Or 3 payments of &euro;297. &euro;290 deposit, stop after 2 sessions if it&rsquo;s not for you</dd></div></dl></div><div class="cmp-card"><h3>RESET Full Immersion</h3><dl><div><dt>Duration</dt><dd>12 weeks</dd></div><div><dt>Format</dt><dd>Hybrid: online + in person in Lisbon</dd></div><div><dt>Sessions</dt><dd>12 live sessions &middot; 12 modules, plus 4 gym &amp; sauna sessions, 2 contrast therapy sessions, 1 optional Hap&eacute; ceremony</dd></div><div><dt>Personal support</dt><dd>One-to-one coaching &middot; 120 min on-call support</dd></div><div><dt>Equipment</dt><dd>HeartMath&reg; Inner Balance + Breathing Box, yours to keep</dd></div><div><dt>Assessment</dt><dd>Free audit to start</dd></div><div><dt>Price</dt><dd>&euro;1,980<br><small>&minus;12% after a workshop</small></dd></div><div><dt>Payment</dt><dd>Or 3 payments of &euro;660. &euro;490 deposit, stop after 2 sessions if it&rsquo;s not for you</dd></div></dl></div></div>
+  </div>
+</section>
+
+<section class="section pillar-section bg-alt offers-compact" id="choose">
+  <div class="container">
+    <h2 class="section-title">Choose your level of support</h2>
+    <p class="section-subtitle">From a one-off personalised plan to twelve weeks of one-to-one coaching.</p>
+    <div class="free-band">
+      <div class="free-band-text">
+        <p class="free-band-eyebrow">Start here &middot; Free</p>
+        <h3 class="free-band-title">Human Performance Audit</h3>
+        <p class="free-band-desc">21 questions, about 3 minutes. You get scored across 9 dimensions (breathing efficiency, autonomic flexibility, somatic load, presence) on screen straight away, then a free 30-minute call to talk them through.</p>
+      </div>
+      <div class="free-band-action">
+        <button class="btn btn-gold" type="button" data-audit-open="short">Take the free audit</button>
+        <p class="free-band-micro">3 min &middot; No card &middot; Results on screen</p>
+      </div>
+    </div>
+
+    <div class="card-grid offers-grid">
+
+      <!-- RESET Assessment -->
+      <div class="offer-card offer-white">
+        <h3 class="offer-name">RESET Blueprint</h3>
+        <p class="offer-price">&euro;80</p>
+        <p class="offer-microline">One-off &middot; No subscription</p>
+        <p class="offer-desc">Your full written plan, built from your audit. Yours to keep and follow on your own.</p>
+        <p class="offer-feature">&rarr; The full 55-question deep assessment</p>
+        <p class="offer-feature">&rarr; Your 9 scores, explained in writing</p>
+        <p class="offer-feature">&rarr; The exact protocols for your bottleneck</p>
+        <p class="offer-feature">&rarr; A 1-hour call to walk you through it</p>
+        <p class="offer-guarantee"><strong>Credited back.</strong> If you join RESET 12 within 30 days, your &euro;80 comes off the price.</p>
+        <a href="https://wa.me/33613741584?text=Hi%20Thibault%2C%20I%27ve%20done%20the%20audit%20and%20I%27d%20like%20the%20RESET%20Blueprint." class="btn btn-gold offer-cta" target="_blank" rel="noopener">Get My Blueprint</a>
+      </div>
+
+      <!-- RESET 12 -->
+      <div class="offer-card offer-dark">
+        <span class="offer-badge">MOST POPULAR</span>
+        <h3 class="offer-name">RESET 12</h3>
+        <p class="offer-format">Online</p>
+        <p class="offer-price">&euro;890</p>
+        <a class="offer-deal" href="/thibault-reset/programs/#workshop-benefits"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9a2 2 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a2 2 0 0 0 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg><span><strong>&minus;12%</strong> after a workshop</span></a>
+        <p class="offer-microline">or 3 payments of &euro;297</p>
+        <div class="offer-divider"></div>
+        <div class="offer-stats">
+          <p>12 Weeks &middot; 12 Live Sessions</p>
+          <p>12 Modules &middot; 120 min On-Call Support</p>
+        </div>
+        <div class="offer-divider"></div>
+        <p class="offer-desc">Reset your nervous system, train presence and reconnect with yourself and others.</p>
+        <p class="offer-included-label">INCLUDED</p>
+        <ul class="offer-included-list">
+          <li><svg width="18" height="18"><use href="#icon-heart-pulse"></use></svg>HeartMath&reg; Inner Balance device</li>
+          <li><svg width="18" height="18"><use href="#icon-box"></use></svg>Breathing Box tool kit</li>
+        </ul>
+        <p class="offer-guarantee"><strong>Try it for 2 sessions.</strong> Your &euro;290 deposit covers your devices, yours to keep. Not for you after 2 sessions? You stop there, nothing more to pay.</p>
+        <a href="https://calendly.com/thibault-postel89/new-meeting" class="btn btn-gold offer-cta" target="_blank" rel="noopener">Apply for RESET</a>
+      </div>
+
+      <!-- RESET FULL IMMERSION -->
+      <div class="offer-card offer-outline">
+        <h3 class="offer-name">RESET FULL IMMERSION</h3>
+        <p class="offer-format"><svg width="14" height="14"><use href="#icon-pin"></use></svg>Hybrid &middot; Lisbon</p>
+        <p class="offer-price">&euro;1,980</p>
+        <a class="offer-deal" href="/thibault-reset/programs/#workshop-benefits"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9a2 2 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a2 2 0 0 0 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg><span><strong>&minus;12%</strong> after a workshop</span></a>
+        <p class="offer-microline">or 3 payments of &euro;660</p>
+        <p class="offer-desc">Everything in RESET 12, plus in-person integration in Lisbon.</p>
+        <p class="offer-included-label">INCLUDED</p>
+        <ul class="offer-included-list">
+          <li><svg width="18" height="18"><use href="#icon-heart-pulse"></use></svg>HeartMath&reg; Inner Balance device</li>
+          <li><svg width="18" height="18"><use href="#icon-box"></use></svg>Breathing Box tool kit</li>
+        </ul>
+        <p class="offer-included-label">IMMERSION ONLY</p>
+        <ul class="offer-included-list">
+          <li><svg width="18" height="18"><use href="#icon-dumbbell"></use></svg>4 Guided Gym &amp; Sauna Sessions</li>
+          <li><svg width="18" height="18"><use href="#icon-droplet"></use></svg>2 Contrast Therapy Sessions</li>
+          <li><svg width="18" height="18"><use href="#icon-feather"></use></svg>1 Hap&eacute; Ceremony (optional, traditional Amazonian plant ritual)</li>
+        </ul>
+        <p class="offer-guarantee"><strong>Try it for 2 sessions.</strong> Your &euro;490 deposit covers your devices and the Lisbon booking. Not for you after 2 sessions? You stop there, nothing more to pay.</p>
+        <a href="https://calendly.com/thibault-postel89/new-meeting" class="btn btn-gold-outline offer-cta" target="_blank" rel="noopener">Apply for Immersion</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+

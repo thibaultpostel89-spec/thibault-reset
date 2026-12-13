@@ -3308,3 +3308,6 @@ main>section.video-hero:first-child>.container{padding-top:56px}
 .pg[data-mode=on] .pg-prs,.pg[data-mode=on] .pg-x,.pg[data-mode=on] .pg-only-pr{display:none}
 .pg[data-mode=pr] .pg-on{display:none}
 @media(max-width:700px){.pg-ph{flex-wrap:wrap;padding:16px}.pg-right{flex-direction:row;align-items:center;width:100%;justify-content:space-between;padding-left:64px}.pg-tabs button{padding:10px 14px;font-size:14px}.pg-tot{flex-direction:column;align-items:flex-start}}
+
+/* photo de Thibault sur les boutons d appel */
+.ph-av{display:inline-block;width:28px;height:28px;border-radius:50%;background:url(/thibault-reset/images/objects/thibault-portrait.jpg) center 20%/cover;border:1.5px solid #E1C88B;margin:-5px 10px -5px -8px;vertical-align:middle;flex:0 0 auto}.has-av{display:inline-flex!important;align-items:center;justify-content:center}

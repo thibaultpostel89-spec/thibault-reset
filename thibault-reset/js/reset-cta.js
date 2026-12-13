@@ -36,3 +36,5 @@ addEventListener('scroll',function(){var y=scrollY;
  last=y},{passive:true});
 nav.addEventListener('click',function(e){if(nav.classList.contains('rs-mini')){e.preventDefault();e.stopPropagation();nav.classList.remove('rs-mini')}},true);
 })();
+
+(function(){var R=/^(Réserver (un |mon )?appel|Book (a |my |your )?(free )?call)/i;function av(){document.querySelectorAll('a,button').forEach(function(b){if(b.querySelector('.ph-av')||(b.closest&&b.closest('#cm,.cm')))return;var t=(b.textContent||'').trim();if(R.test(t)){var s=document.createElement('span');s.className='ph-av';s.setAttribute('aria-hidden','true');b.insertBefore(s,b.firstChild);b.classList.add('has-av')}})}var q;function go(){clearTimeout(q);q=setTimeout(av,60)}if(document.readyState!='loading')av();else document.addEventListener('DOMContentLoaded',av);new MutationObserver(go).observe(document.documentElement,{childList:true,subtree:true})})();
