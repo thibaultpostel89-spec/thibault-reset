@@ -199,7 +199,9 @@ body.on .lb.act .pill{fill:#4A3B2C;stroke:#4A3B2C}body.on .lb.act .pt{fill:#F3E2
 .free{display:inline-block;transform:rotate(-3deg);background:var(--gold);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;margin-left:8px}
 .note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
 @media(max-width:700px){.th{grid-template-columns:1fr}.th h1{font-size:38px}.th p.s{font-size:15px}.fig svg{width:118%;margin:0 -9%}nav .links a{display:none}.qm{padding:22px 18px}.qm h2{font-size:25px}}
-html,body{overflow-x:clip}.btn,.cta2,.cta3,.qnav .go,.cm .cm-go{transition:background .3s ease,color .3s ease,box-shadow .3s ease,transform .2s ease,border-color .3s ease!important}
+html,body{overflow-x:clip}.tgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tg{border:1px solid rgba(176,141,87,.55);background:#FBF8F2;color:var(--deep);border-radius:99px;padding:9px 14px;font:600 14px Manrope,sans-serif;cursor:pointer;transition:background .25s,color .25s}.tg:hover{background:var(--deep);color:#fff;border-color:var(--deep)}
+html.embed,html.embed body{background:transparent!important}html.embed body>*:not(.qz):not(.cm):not(script):not(.dpg){display:none!important}html.embed .qz{background:rgba(30,24,18,.35)}
+.btn,.cta2,.cta3,.qnav .go,.cm .cm-go{transition:background .3s ease,color .3s ease,box-shadow .3s ease,transform .2s ease,border-color .3s ease!important}
 .btn:not(.btn-o):hover,.cta2:hover,.qnav .go:not(:disabled):hover,.cm .cm-go:hover{background:transparent!important;color:var(--deep)!important;box-shadow:inset 0 0 0 1.5px var(--deep)!important;transform:translateY(-1px)}
 .btn-o:hover{background:var(--deep)!important;color:#fff!important;border-color:var(--deep)!important;transform:translateY(-1px)}
 .cta3:hover{background:rgba(176,141,87,.14)!important}
@@ -312,7 +314,8 @@ const Q=[
 const qv=document.getElementById('qv'),qz=document.getElementById('qz');
 function head(n){return `<div class="qtop">Question ${n} of 3</div><div class="qbar"><i style="width:${n*33.3}%"></i></div><span class="qchip">${st.theme} · ${st.goal}</span>`}
 function render(){qz.classList.toggle('side',step>=3);
- if(step<2){const q=Q[step];qv.innerHTML=head(step+1)+`<h2>${q.t}</h2><p class="sub">${q.s}</p><div class="opts">${q.o.map(o=>`<button class="opt${st[q.k]==o?' on':''}" data-v="${o}">${o}</button>`).join('')}</div><div class="qnav"><button class="back" ${step?'':'data-close'}>← ${step?'Back':'Close'}</button><button class="go" ${st[q.k]?'':'disabled'}>Continue</button></div>`;
+ if(step<0){const T=[...document.querySelectorAll('.pw[data-theme]')];qv.innerHTML=`<div class="qtop">Create your programme</div><h2>What do you want coaching on?</h2><p class="sub">Choose what you want to work on.</p><div class="tgs">${T.map(p=>`<button class="tg" data-t="${p.dataset.theme}" data-g="${p.dataset.goal}">${p.dataset.theme}</button>`).join('')}</div>`;qv.querySelectorAll('.tg').forEach(b=>b.onclick=()=>{st.theme=b.dataset.t;st.goal=b.dataset.g;step=0;render()});return}
+ if(step<2){const q=Q[step];qv.innerHTML=head(step+1)+`<h2>${q.t}</h2><p class="sub">${q.s}</p><div class="opts">${q.o.map(o=>`<button class="opt${st[q.k]==o?' on':''}" data-v="${o}">${o}</button>`).join('')}</div><div class="qnav"><button class="back" ${step||window.FT?'':'data-close'}>← ${step||window.FT?'Back':'Close'}</button><button class="go" ${st[q.k]?'':'disabled'}>Continue</button></div>`;
   qv.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st[q.k]=b.dataset.v;render()});}
  else if(step==2){qv.innerHTML=head(3)+`<h2>Last step</h2><p class="sub">So we can match you with the right experts and send you your programme.</p><div class="lbl2">Session language</div><div class="seg" data-k="lang">${['Français','English','Português'].map(o=>`<button class="opt${st.lang==o?' on':''}">${o}</button>`).join('')}</div><div class="lbl2">Where?</div><div class="seg" data-k="lieu">${['Online','In person in Lisbon'].map(o=>`<button class="opt${st.lieu==o?' on':''}">${o}</button>`).join('')}</div><div class="lbl2">Your email</div><input class="inp" type="email" id="em" placeholder="name@email.com" value="${st.email}" autocomplete="email"><label class="cons"><input type="checkbox" id="ok" ${st.ok?'checked':''}><span>I agree that Soma Roots may use my answers to build my programme and contact me. They are never shared without my consent.</span></label><div class="err" id="er"></div><div class="qnav"><button class="back">← Back</button><button class="go">See my programme</button></div>`;
   qv.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.email=document.getElementById('em').value;st.ok=document.getElementById('ok').checked;st[g.dataset.k]=b.textContent;render()}));}
@@ -419,5 +422,11 @@ document.getElementById('cmx').onclick=cl;m.addEventListener('click',function(ev
 f.addEventListener('submit',function(ev){ev.preventDefault();var v=e.value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){er.textContent='Please enter a valid email.';return}
 var th='';try{th=st.theme||''}catch(x){}
 try{fetch('https://api.web3forms.com/submit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'3d8e2c89-e82d-479a-aa08-69727887bd39',subject:'Soma Roots · demande d’appel'+(th?' : '+th:''),from_name:'Soma Roots',email:v,telephone:ph.value.trim()||'non renseigné',theme:th||'aucun'})}).catch(function(){})}catch(x){}
-f.querySelector('.cm-go').textContent='One moment…';setTimeout(function(){location.href=C+'?email='+encodeURIComponent(v)},350)});})();</script>
+f.querySelector('.cm-go').textContent='One moment…';setTimeout(function(){(window.top||window).location.href=C+'?email='+encodeURIComponent(v)},350)});})();</script>
+<script>(function(){var q=new URLSearchParams(location.search),E=q.get('embed')==='1',qz=document.getElementById('qz'),cm=document.getElementById('cm');
+if(E){document.documentElement.classList.add('embed');var tell=function(){parent.postMessage('sr-close','*')};
+var was=false;new MutationObserver(function(){var o=qz.classList.contains('open')||(cm&&cm.classList.contains('on'))||!!document.querySelector('.dpg.open');if(was&&!o)tell();was=o}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']});}
+if(q.get('creer')==='1'){window.FT=1;step=-1;render();qz.classList.add('open');qz.setAttribute('aria-hidden','false')}
+if(q.get('appel')==='1'){var a=document.querySelector('.stk a[href*="calendly.com"]')||document.querySelector('a[href*="calendly.com"]');if(a)a.click()}
+})();</script>
 </body></html>
