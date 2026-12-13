@@ -3311,3 +3311,33 @@ main>section.video-hero:first-child>.container{padding-top:56px}
 
 /* photo de Thibault sur les boutons d appel */
 .ph-av{display:inline-block;width:28px;height:28px;border-radius:50%;background:url(/thibault-reset/images/objects/thibault-portrait.jpg) center 20%/cover;border:1.5px solid #E1C88B;margin:-5px 10px -5px -8px;vertical-align:middle;flex:0 0 auto}.has-av{display:inline-flex!important;align-items:center;justify-content:center}
+/* Programmes : détail des phases (comme la page découverte), version générique */
+.pg{max-width:1180px}
+.pg-grid{display:grid;grid-template-columns:1fr 340px;gap:26px;align-items:start;text-align:left}
+.pg-ph-l{display:grid;gap:14px}
+.pg-d{padding:22px 24px;border-radius:20px;background:#48543F;border:1px solid rgba(255,255,255,.22)}
+.bg-alt .pg-d,.bg-dark .pg-d{background:#3B4532}
+.pg-d1{border:1.5px solid #fff}
+.pg-dh{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pg-lb{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#E1C88B}
+.pg-d .pg-pr{font:700 18px var(--font-sans,Manrope,sans-serif);color:#fff;white-space:nowrap}
+.pg-d h3{font-family:var(--font-serif,'DM Serif Display',serif);font-size:24px;font-weight:400;color:#fff;margin:6px 0 4px}
+.pg-d p{font-size:15px;line-height:1.5;color:#fff;margin:0 0 14px}
+.pg-c{display:flex;flex-wrap:wrap;gap:10px}
+.pg-e{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border-radius:14px;background:rgba(255,255,255,.07)}
+.pg-e img,.pg-sil{width:58px;height:58px;border-radius:10px;object-fit:cover;flex:0 0 auto}
+.pg-sil{background:radial-gradient(circle at 50% 38%,#d9cfbf 22%,transparent 23%),radial-gradient(ellipse at 50% 100%,#d9cfbf 45%,transparent 46%),#eee6d8;filter:blur(2.5px)}
+.pg-e b{display:block;font-size:15px;color:#fff}.pg-e span{display:block;font-size:13.5px;color:#fff}.pg-e em{display:block;font-style:normal;font-size:12.5px;font-weight:700;color:#E1C88B;margin-top:2px}
+.pg-side{position:sticky;top:110px}
+.pg-box{padding:24px;border-radius:22px;background:#3B4532;border:1.5px solid #fff;color:#fff}
+.pg-bt{font-size:19px;margin-bottom:10px}
+.pg-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:16px}
+.pg-row b{font-size:20px;white-space:nowrap}.pg-row small{font-size:13px}
+.pg-now{border-bottom:0}
+.pg-box .pg-deal{display:inline-block;margin:0 0 14px}
+.pg-go{width:100%;padding:15px;border-radius:99px;border:0;background:#C6D9A5;color:#302B27;font:800 16px var(--font-sans,Manrope,sans-serif);cursor:pointer}
+.pg-note{font-size:13.5px;text-align:center;margin:12px 0 0;color:#fff}
+.pg-ns{text-align:center;font-weight:700;margin:18px 0 8px;font-size:14px}
+.pg-call{width:100%;padding:12px 14px;border-radius:99px;border:1.5px dashed #E1C88B;background:none;color:#fff;font:800 15px var(--font-sans,Manrope,sans-serif);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+.pg-free{background:#E1C88B;color:#302B27;font-size:12px;padding:3px 8px;border-radius:6px;transform:rotate(-4deg)}
+@media(max-width:900px){.pg-grid{grid-template-columns:1fr}.pg-side{position:static}.pg-d{padding:18px}.pg-e{flex:1 1 100%}}

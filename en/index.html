@@ -481,10 +481,10 @@ function res(){var R=T.R[S.ti]||T.R[0],fm=T.F[S.ri==null?0:S.ri]||'';
  '<div class="w-card"><h3>'+T.rFocus+'</h3><ul>'+R.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'+
  '<div class="w-card"><h3>'+T.rStart+'</h3><ul>'+T.rStartL.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="w-who"><img src="/thibault-reset/images/objects/thibault-portrait.jpg" alt="">'+T.rWho+'</div></div>'+
  '<div class="w-card"><h3>'+T.rFmt+'</h3><p>'+fm+'</p></div>'+
- '<div class="w-acts"><button type="button" class="w-go" id="w-dt">'+T.detail+' →</button><a class="w-ghost" id="w-call" href="https://calendly.com/thibault-postel89/new-meeting" target="_blank" rel="noopener">'+T.call+'</a></div><button type="button" class="w-ghost" id="w-hm" style="margin-top:12px;border-color:rgba(255,255,255,.3)">'+T.home+'</button><p class="w-note">'+T.note+'</p></div></div></div>';
+ '<div class="w-acts"><button type="button" class="w-go" id="w-dt">'+T.detail+' →</button></div><p class="w-note">'+T.note+'</p></div></div></div>';
  box.querySelector('.w-back').onclick=function(){dir=-1;step--;q()};
  d.getElementById('w-dt').onclick=function(){if(SEC){home();if(typeof openDP==='function')openDP();return}exit();setTimeout(function(){if(typeof openDP==='function')openDP()},500)};
- d.getElementById('w-hm').onclick=exit;}
+ var _hm=d.getElementById('w-hm');if(_hm)_hm.onclick=exit;}
 window.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#w-call')){if(SEC)home();else exit()}},true);
 d.addEventListener('keydown',function(e){if(e.key==='Escape'&&H.classList.contains('srw-on')&&!box.querySelector('.w-q'))exit()});
 if(SEC){root.classList.add('sec');if(V2)root.classList.add('v2');home();
