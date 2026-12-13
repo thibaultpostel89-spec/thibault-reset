@@ -3360,3 +3360,6 @@ main>section.video-hero:first-child>.container{padding-top:56px}
 .hero-v2 .hero-eyebrow span,.hero-v2 .hero-subtitle .hl{white-space:nowrap}
 @media(min-width:761px){.hero-v2 .hero-cta{padding:1.15rem 2.6rem;font-size:1.12rem}}
 .hero-v2{max-width:100%;box-sizing:border-box}.hero-v2 .hero-eyebrow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;max-width:100%}
+
+/* Menu ordinateur : casque, FR|EN, Menu plus gros (13/12) */
+@media(min-width:761px){.fn-snd svg,.rs-snd .b1 svg{width:28px!important;height:28px!important}.fn-seg a,.rs-seg a{font-size:14px!important;padding:6px 12px!important}.fn-menu,.rs-menu{font-size:20px!important}.fn-menu span,.rs-menu span{font-size:20px!important}.fn-menu svg,.rs-menu svg{width:8px!important;height:22px!important}}
