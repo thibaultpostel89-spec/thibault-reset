@@ -193,7 +193,25 @@ body.on .lb.act .pill{fill:#4A3B2C;stroke:#4A3B2C}body.on .lb.act .pt{fill:#F3E2
 .free{display:inline-block;transform:rotate(-3deg);background:var(--gold);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;margin-left:8px}
 .note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
 @media(max-width:700px){.th{grid-template-columns:1fr}.th h1{font-size:38px}.th p.s{font-size:15px}.fig svg{width:118%;margin:0 -9%}nav .links a{display:none}.qm{padding:22px 18px}.qm h2{font-size:25px}}
-html,body{overflow-x:clip}.hand{position:relative;width:88px;height:108px;margin:-14px auto -18px}
+html,body{overflow-x:clip}.lb .pill,.lb .pt{transform-box:fill-box;transform-origin:center;transform:scale(1.15)}
+.sn-link rect,.sn-link text{transform-box:fill-box;transform-origin:center;transform:scale(1.2)}
+@media(max-width:700px){.lb .pill,.lb .pt{transform:scale(1.4)}.sn-link rect,.sn-link text{transform:scale(1.6)}}
+.cm{position:fixed;inset:0;z-index:200;background:rgba(43,34,25,.55);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
+.cm.on{display:flex}
+.cm-b{background:#F3EEE4;border-radius:24px;max-width:430px;width:100%;padding:30px 28px 26px;position:relative;box-shadow:0 30px 60px -20px rgba(0,0,0,.4)}
+.cm-x{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:1px solid #E1D6C5;background:#fff;font-size:18px;cursor:pointer;color:#4A3B2C}
+.cm-h{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.cm-h img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid #B08D57}
+.cm-h h3{font-family:'DM Serif Display';font-weight:400;font-size:25px;line-height:1.15;color:#4A3B2C;margin:0}
+.cm-tag{display:inline-block;background:#B08D57;color:#fff;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:5px;margin-top:5px}
+.cm-s{color:#6E6357;font-size:15px;line-height:1.5;margin:0 0 16px}
+.cm label{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#B08D57;margin:12px 0 6px}
+.cm label i{font-style:normal;text-transform:none;letter-spacing:0;font-weight:600;color:#8A7F70}
+.cm input{width:100%;box-sizing:border-box;border:1px solid #D6C3A0;border-radius:14px;padding:14px 16px;font:500 16px Manrope,sans-serif;background:#fff;color:#4A3B2C}
+.cm .cm-go{margin-top:18px;width:100%;background:#4A3B2C;color:#fff;border:0;border-radius:99px;padding:16px;font:800 16px Manrope,sans-serif;cursor:pointer}
+.cm .cm-er{color:#A3402F;font-size:13.5px;min-height:18px;margin-top:8px}
+.cm .cm-n{font-size:12.5px;color:#8A7F70;text-align:center;margin:10px 0 0}
+.hand{position:relative;width:88px;height:108px;margin:-14px auto -18px}
 .hand svg{position:absolute;left:4px;top:0}
 .hand svg{filter:drop-shadow(0 0 6px rgba(233,193,122,.7));animation:handTap 1.8s ease-in-out infinite;position:relative;z-index:1}
 .hand-r{position:absolute;left:43px;top:73px;width:28px;height:28px;border-radius:50%;border:1.5px solid #B08D57;opacity:0;animation:handRing 1.8s ease-out infinite}
@@ -377,4 +395,15 @@ const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function draw(){const v=scrollY+innerHeight*.72;let done=true;P.forEach(p=>{let k=rm?1:Math.max(0,Math.min(1,(v-p.y0)/Math.max(1,p.y1-p.y0)));if(k<1)done=false;p.g.style.strokeDashoffset=p.L*(1-k)});btn.classList.toggle("lit",done&&P.length>0)}
 addEventListener("scroll",draw,{passive:true});let to;addEventListener("resize",()=>{clearTimeout(to);to=setTimeout(build,150)});addEventListener("load",build);document.fonts&&document.fonts.ready.then(build);build()})()</script><script>(function(){var f=document.querySelector('.powers .pw');if(!f||!('IntersectionObserver' in window))return;var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){f.classList.add('pulse');document.querySelectorAll('.powers .pw').forEach(function(t,i){setTimeout(function(){t.classList.add('bob')},300+i*140)});o.disconnect();}},{threshold:.6});o.observe(f);})();</script>
 <script>(function(){var q=new URLSearchParams(location.search);var t=q.get('programme');if(!t||typeof openDP!=='function')return;var tile=[].find.call(document.querySelectorAll('.pw'),function(e){return e.dataset.theme===t});if(!tile)return;st.theme=t;st.goal=tile.dataset.goal;if(q.get('lieu')==='lisbonne')st.lieu=document.documentElement.lang==='en'?'In person in Lisbon':'En présentiel à Lisbonne';if(q.get('langue'))st.lang=q.get('langue');if(q.get('email'))st.email=q.get('email');setTimeout(openDP,50);})();</script>
+<div class="cm" id="cm" role="dialog" aria-modal="true" aria-labelledby="cmt"><form class="cm-b" id="cmf" novalidate><button type="button" class="cm-x" id="cmx" aria-label="Fermer">✕</button><div class="cm-h"><img src="/thibault-reset/images/objects/thibault-portrait.jpg" alt=""><div><h3 id="cmt">Réserver un appel avec moi</h3><span class="cm-tag">Gratuit</span></div></div><p class="cm-s">30 minutes pour faire le point ensemble. Laisse ton email, puis choisis ton créneau.</p><label for="cme">Ton email</label><input id="cme" type="email" autocomplete="email" placeholder="prenom@email.com" required><label for="cmp">Ton téléphone <i>(facultatif)</i></label><input id="cmp" type="tel" autocomplete="tel" placeholder="+351 …"><div class="cm-er" id="cmr"></div><button class="cm-go" type="submit">Choisir mon créneau →</button><p class="cm-n">Tes coordonnées servent seulement à préparer l’appel.</p></form></div>
+<script>(function(){var m=document.getElementById('cm'),f=document.getElementById('cmf'),e=document.getElementById('cme'),ph=document.getElementById('cmp'),er=document.getElementById('cmr'),C='https://calendly.com/thibault-postel89/new-meeting';
+function op(){m.classList.add('on');er.textContent='';try{if(typeof st!=='undefined'&&st.email)e.value=st.email}catch(x){}setTimeout(function(){e.focus()},50)}
+function cl(){m.classList.remove('on')}
+e.oninput=function(){er.textContent=''};
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href*="calendly.com"]');if(!a)return;ev.preventDefault();op()},true);
+document.getElementById('cmx').onclick=cl;m.addEventListener('click',function(ev){if(ev.target===m)cl()});document.addEventListener('keydown',function(ev){if(ev.key==='Escape')cl()});
+f.addEventListener('submit',function(ev){ev.preventDefault();var v=e.value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){er.textContent='Indique un email valide.';return}
+var th='';try{th=st.theme||''}catch(x){}
+try{fetch('https://api.web3forms.com/submit',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'3d8e2c89-e82d-479a-aa08-69727887bd39',subject:'Soma Roots · demande d’appel'+(th?' : '+th:''),from_name:'Soma Roots',email:v,telephone:ph.value.trim()||'non renseigné',theme:th||'aucun'})}).catch(function(){})}catch(x){}
+f.querySelector('.cm-go').textContent='Un instant…';setTimeout(function(){location.href=C+'?email='+encodeURIComponent(v)},350)});})();</script>
 </body></html>
