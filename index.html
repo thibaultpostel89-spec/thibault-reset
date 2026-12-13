@@ -310,6 +310,176 @@ body.on-intuition .fgl .g-intuition,body.on-calme .fgl .g-calme,body.on-focus .f
 .th h1 em{color:#E1C88B!important}
 .th .btn-hero{color:#302B27!important}
 </style></head><body>
+<style id="srw-css">
+#srw{position:fixed;inset:0;z-index:9000;display:none;color:#fff;font-family:Manrope,sans-serif;background:#2f3828;overflow:hidden}
+html.srw-on #srw{display:block}html.srw-on,html.srw-on body{overflow:hidden!important}
+html.srw-on #fnav,html.srw-on .stk{visibility:hidden}
+#srw .w-bg{position:absolute;inset:-4%;background:#3b4532 url(/images/tronc-mousse.webp) 30% 50%/cover no-repeat;animation:wDrift 40s ease-in-out infinite alternate;will-change:transform}
+#srw video.w-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}#srw video.w-vid.on{display:block}
+#srw .w-ov{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(47,56,40,.42),rgba(36,43,31,.7) 78%),linear-gradient(180deg,rgba(36,43,31,.2),rgba(36,43,31,.55))}
+@keyframes wDrift{from{transform:scale(1) translate(0,0)}to{transform:scale(1.07) translate(-1.5%,-1%)}}
+#srw .w-scr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 22px;overflow-y:auto;text-align:center;opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}
+#srw .w-scr.on{opacity:1;transform:none;pointer-events:auto}
+#srw .w-lng{position:absolute;top:18px;right:18px;z-index:3;display:inline-flex;padding:2px;gap:2px;border-radius:99px;border:1px solid rgba(255,255,255,.28);background:rgba(36,43,31,.35);backdrop-filter:blur(6px)}
+#srw .w-lng a{font:700 12px Manrope,sans-serif;letter-spacing:.08em;color:#fff;text-decoration:none;padding:5px 10px;border-radius:99px;opacity:.8}#srw .w-lng a.on{background:#C6D9A5;color:#000;opacity:1}
+#srw .w-logo{width:150px;height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35));margin-bottom:22px}
+#srw h1.w-h{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(34px,5.4vw,66px);line-height:1.05;margin:0 0 14px;max-width:900px;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+#srw .w-sub{font-size:clamp(16px,1.6vw,21px);line-height:1.45;color:#fff;opacity:.92;max-width:780px;margin:0 auto 26px}#srw .w-sub em{white-space:nowrap}
+#srw .w-sub em{font-family:'DM Serif Display',Georgia,serif;font-style:italic;color:#E1C88B;font-size:1.08em}
+#srw .w-pil{display:flex;align-items:center;justify-content:center;gap:0;margin:0 0 38px;flex-wrap:wrap}
+#srw .w-pil span{display:flex;align-items:center;gap:10px;font-size:16px;padding:4px 22px;color:#fff}
+#srw .w-pil span+span{border-left:1px solid rgba(255,255,255,.3)}
+#srw .w-pil svg{color:#C6D9A5;flex:0 0 auto}
+#srw .w-ctas{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%;max-width:960px}
+#srw .w-cta{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border-radius:30px;padding:26px 26px 24px;text-decoration:none;cursor:pointer;font:inherit;text-align:center;transition:transform .25s,box-shadow .25s,background .25s}
+#srw .w-cta b{display:flex;align-items:center;gap:12px;font-size:clamp(19px,2vw,25px);font-weight:800;letter-spacing:-.01em}
+#srw .w-cta small{font-size:15px;line-height:1.45;max-width:340px}
+#srw .w-cta .ar{transition:transform .25s}#srw .w-cta:hover .ar{transform:translateX(4px)}
+#srw .w-p{background:#C6D9A5;color:#000;border:0;box-shadow:0 0 0 6px rgba(198,217,165,.16),0 18px 50px rgba(0,0,0,.28)}#srw .w-p small{color:#1d2418}
+#srw .w-p:hover{transform:translateY(-3px);box-shadow:0 0 0 8px rgba(198,217,165,.22),0 22px 56px rgba(0,0,0,.32)}
+#srw .w-s{background:rgba(36,43,31,.45);color:#fff;border:1.5px solid #E1C88B;backdrop-filter:blur(6px)}#srw .w-s b svg{color:#E1C88B}#srw .w-s small{color:rgba(255,255,255,.88)}
+#srw .w-s:hover{transform:translateY(-3px);background:rgba(36,43,31,.6)}
+#srw .w-foot{margin-top:26px;font-size:12.5px;opacity:.7}
+/* questionnaire */
+#srw .w-q{justify-content:flex-start;padding:0}
+#srw .w-top{position:sticky;top:0;width:100%;max-width:720px;display:flex;align-items:center;gap:14px;padding:20px 22px 10px;z-index:2}
+#srw .w-back{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:18px;flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+#srw .w-back:hover{background:rgba(255,255,255,.18)}
+#srw .w-prog{flex:1;height:6px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden}#srw .w-prog i{display:block;height:100%;background:#C6D9A5;border-radius:99px;transition:width .45s ease}
+#srw .w-cnt{font-size:12.5px;font-weight:700;letter-spacing:.08em;opacity:.8;min-width:44px;text-align:right}
+#srw .w-body{width:100%;max-width:720px;padding:18px 22px 40px;margin:auto 0;display:flex;flex-direction:column;align-items:center}
+#srw .w-step{width:100%;animation:wIn .45s ease both}#srw .w-step.bk{animation-name:wInB}
+@keyframes wIn{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}@keyframes wInB{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+#srw .w-step h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,42px);line-height:1.1;margin:6px 0 8px}
+#srw .w-step .w-hint{opacity:.85;margin:0 0 24px;font-size:16px}
+#srw .w-eb{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#C6D9A5}
+#srw .w-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;width:100%}
+#srw .w-list{display:flex;flex-direction:column;gap:12px;width:100%}
+#srw .w-o{display:flex;align-items:center;gap:14px;text-align:left;background:rgba(72,84,63,.72);border:1.5px solid rgba(198,217,165,.22);border-radius:20px;padding:18px 20px;color:#fff;font:600 17px Manrope,sans-serif;cursor:pointer;transition:transform .2s,border-color .2s,background .2s;backdrop-filter:blur(6px)}
+#srw .w-o:hover{transform:translateY(-2px);border-color:#C6D9A5}
+#srw .w-o.on{background:#C6D9A5;color:#000;border-color:#C6D9A5}
+#srw .w-o .ic{flex:0 0 auto;width:44px;height:44px;border-radius:14px;background:rgba(198,217,165,.14);display:flex;align-items:center;justify-content:center;color:#C6D9A5}
+#srw .w-o.on .ic{background:rgba(0,0,0,.08);color:#000}
+#srw .w-o .ic svg{width:26px;height:26px}
+#srw .w-o span{display:flex;flex-direction:column;gap:2px}#srw .w-o small{font-weight:500;font-size:13.5px;opacity:.8}
+#srw .w-in{width:100%;box-sizing:border-box;background:rgba(255,255,255,.95);border:0;border-radius:18px;padding:18px 20px;font:600 17px Manrope,sans-serif;color:#000;margin:4px 0 14px}
+#srw .w-cons{display:flex;gap:12px;text-align:left;font-size:14px;line-height:1.45;opacity:.92;cursor:pointer;margin-bottom:8px}#srw .w-cons input{width:20px;height:20px;accent-color:#C6D9A5;flex:0 0 auto;margin-top:1px}
+#srw .w-err{color:#E1C88B;min-height:20px;font-size:14px;font-weight:600;margin:4px 0}
+#srw .w-go{margin-top:10px;background:#C6D9A5;color:#000;border:0;border-radius:99px;padding:17px 34px;font:800 17px Manrope,sans-serif;cursor:pointer;transition:transform .2s}#srw .w-go:hover{transform:translateY(-2px)}#srw .w-go:disabled{opacity:.6;cursor:default}
+#srw .w-res{text-align:left;width:100%}
+#srw .w-chip{display:inline-block;background:#E1C88B;color:#000;font-weight:800;font-size:13px;border-radius:99px;padding:6px 14px;margin-bottom:10px}
+#srw .w-card{background:rgba(72,84,63,.82);border:1px solid rgba(198,217,165,.25);border-radius:22px;padding:20px 22px;margin:14px 0;backdrop-filter:blur(6px)}
+#srw .w-card h3{margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#C6D9A5}
+#srw .w-card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+#srw .w-card li{display:flex;gap:10px;line-height:1.45;font-size:16px}#srw .w-card li:before{content:"";flex:0 0 8px;height:8px;margin-top:8px;border-radius:50%;background:#E1C88B}
+#srw .w-card p{margin:0;line-height:1.5;font-size:15.5px}
+#srw .w-who{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:14.5px}#srw .w-who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+#srw .w-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+#srw .w-acts .w-go{margin-top:0}
+#srw .w-ghost{display:inline-flex;align-items:center;border:1.5px solid #E1C88B;color:#fff;border-radius:99px;padding:15px 26px;font:700 16px Manrope,sans-serif;text-decoration:none;background:transparent;cursor:pointer}
+#srw .w-note{font-size:13px;opacity:.75;margin-top:18px;line-height:1.5}
+#srw .w-x{position:absolute;top:18px;left:18px;z-index:3;color:#fff;opacity:.75;font-size:13px;text-decoration:underline;background:none;border:0;cursor:pointer;font-family:inherit}
+@media (max-width:760px){
+ #srw .w-scr.w-home{justify-content:flex-start;padding:64px 18px 26px}
+ #srw .w-logo{width:96px;margin-bottom:14px}
+ #srw h1.w-h{font-size:31px;margin-bottom:10px}
+ #srw .w-sub{font-size:15.5px;margin-bottom:16px}
+ #srw .w-pil{margin-bottom:22px;flex-wrap:nowrap}#srw .w-pil span{font-size:13px;padding:2px 9px;gap:5px;white-space:nowrap}#srw .w-pil svg{width:16px;height:16px}
+ #srw .w-cta b{font-size:18.5px;gap:9px}#srw .w-cta b svg{width:20px;height:20px}
+ #srw .w-ctas{grid-template-columns:1fr;gap:12px}
+ #srw .w-cta{padding:18px 18px 16px;border-radius:24px;gap:5px}#srw .w-cta small{font-size:13.5px}
+ #srw .w-grid{grid-template-columns:1fr;gap:10px}
+ #srw .w-o{padding:14px 16px;font-size:16px}
+ #srw .w-foot{margin-top:16px}
+}
+@media (max-width:760px) and (max-height:700px){#srw .w-scr.w-home{padding-top:58px}#srw .w-logo{width:72px;margin-bottom:10px}#srw h1.w-h{font-size:26px}#srw .w-sub{font-size:14.5px;margin-bottom:12px}#srw .w-pil{margin-bottom:16px}#srw .w-cta{padding:15px 16px 14px}}
+@media (max-width:370px){#srw .w-pil span{font-size:12px;padding:2px 6px}}
+@media (prefers-reduced-motion:reduce){#srw .w-bg{animation:none}#srw .w-step{animation:none}}
+</style>
+<div id="srw" role="dialog" aria-modal="true" aria-labelledby="srw-h"><div class="w-bg" aria-hidden="true"></div><video class="w-vid" muted loop playsinline preload="none" aria-hidden="true" data-src=""></video><div class="w-ov" aria-hidden="true"></div><div id="srw-in"></div></div>
+<script>
+(function(){
+var d=document,H=d.documentElement,EN=(H.lang||'').indexOf('en')===0,K='sr-welcome';
+var skip=false;try{skip=sessionStorage.getItem(K)==='1'}catch(e){}
+if(location.search||location.hash)skip=true;
+var force=/[?&]bienvenue\b/.test(location.search);if(force){skip=false;try{history.replaceState(null,'',location.pathname)}catch(e){}}
+try{if(!force&&d.referrer&&new URL(d.referrer).host===location.host)skip=true}catch(e){}
+if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|whatsapp/i.test(navigator.userAgent))skip=true;
+var T=EN?{
+ h:'Coaching &amp; therapeutic support',sub:'A personalised approach based on <em>nervous system regulation</em>.',p:['Regulation','Resilience','Performance'],
+ c1:'Create my programme',c1s:'Answer a few questions to discover the path that fits your needs.',c2:'Discover our approach',c2s:'Discover our methods, our tools and the support we offer.',foot:'Lisbon and online · about 2 minutes',
+ back:'Back',of:'of',q1:'What would you like to work on?',q1s:'Choose what matters most to you right now.',lang:'Which language for your sessions?',langs:'Sessions are available in these three languages.',
+ where:'Where would you like to be coached?',wheres:'Online from anywhere, or in person in Lisbon.',W:['Online','In person in Lisbon'],Wd:['Video sessions, wherever you are','With a physical phase in Lisbon'],
+ em:'Where should we send your programme?',ems:'You will receive your personalised path by email.',ph:'firstname@email.com',cons:'I agree that Soma Roots uses my answers to create my programme and contact me. They are never shared without my consent.',
+ eE:'Please enter a valid email.',eC:'Tick the box to continue.',see:'See my programme',sending:'One moment…',
+ rEb:'Your personalised path',rH:'Here is where we would start',rFocus:'What your coaching could focus on',rStart:'To begin',rStartL:['3 one-hour sessions with Thibault','Your programme built around you','Your first breathing practices','Your personal follow-up portal'],rWho:'With Thibault, your coach from start to finish',
+ rFmt:'Your format',detail:'See the details and prices',call:'Book a free call',home:'Discover our approach',
+ note:'These are coaching suggestions based on your answers, not a medical diagnosis. Thibault refines your programme with you.',
+ R:[['Understand what triggers the urge, with more in-depth support','Short breathing techniques to ride out cravings','New routines to replace the automatic habit'],['Slow breathing to switch your body into rest mode','Heart coherence biofeedback (HeartMath)','Notice body signals before tension builds'],['An evening breathing ritual','Less screen load at the end of the day','A daily rhythm that prepares the night'],['Breathing and CO₂ training for a clear mind','Distraction-free work blocks','Biofeedback to find calm focus'],['Step out of constant alert mode','Recovery micro-breaks in your day','Contrast therapy and movement to recharge (depending on your profile)'],['Conscious breathing and grounding in the body','Less digital scattering','Short practices that fit your daily life'],['Stay calm in difficult conversations','Read your body signals before reacting','Somatic work to reconnect with others'],['Somatic practices to listen to your body','Slow breathing to quiet mental noise','A guided body-sensation journal']],
+ F:['One session a week, at a gentle pace','Two sessions a week, steady progress','An intensive start to move fast'],months:'coaching over 3 to 4 months'
+}:{
+ h:'Coaching &amp; accompagnement thérapeutique',sub:'Une approche personnalisée basée sur la régulation du <em>système nerveux</em>.',p:['Régulation','Résilience','Performance'],
+ c1:'Créer mon programme',c1s:'Réponds à quelques questions pour découvrir le parcours adapté à tes besoins.',c2:'Découvrir notre approche',c2s:'Découvre nos méthodes, nos outils et les accompagnements proposés.',foot:'Lisbonne et en ligne · environ 2 minutes',
+ back:'Retour',of:'sur',q1:'Sur quoi veux-tu être accompagné ?',q1s:'Choisis ce qui compte le plus pour toi en ce moment.',lang:'Dans quelle langue, tes séances ?',langs:'Les séances se font dans l’une de ces trois langues.',
+ where:'Où veux-tu être accompagné ?',wheres:'En ligne où que tu sois, ou en présentiel à Lisbonne.',W:['En ligne','En présentiel à Lisbonne'],Wd:['Séances en visio, où que tu sois','Avec une phase physique à Lisbonne'],
+ em:'Où t’envoyer ton programme ?',ems:'Tu recevras ton parcours personnalisé par email.',ph:'prenom@email.com',cons:'J’accepte que Soma Roots utilise mes réponses pour créer mon programme et me recontacter. Elles ne sont jamais partagées sans mon accord.',
+ eE:'Indique un email valide.',eC:'Coche la case pour continuer.',see:'Voir mon programme',sending:'Un instant…',
+ rEb:'Ton parcours personnalisé',rH:'Voici par où on commencerait',rFocus:'Ce sur quoi ton coaching pourrait porter',rStart:'Pour commencer',rStartL:['3 séances d’1 h avec Thibault','Ton programme construit autour de toi','Tes premières pratiques de respiration','Ton portail de suivi personnel'],rWho:'Avec Thibault, ton coach du début à la fin',
+ rFmt:'Ton format',detail:'Voir le détail et les prix',call:'Réserver un appel gratuit',home:'Découvrir notre approche',
+ note:'Ce sont des pistes de coaching tirées de tes réponses, pas un diagnostic médical. Thibault affine ton programme avec toi.',
+ R:[['Comprendre ce qui déclenche l’envie, avec un suivi plus approfondi','Des respirations courtes pour traverser les moments d’envie','De nouvelles routines pour remplacer l’automatisme'],['Une respiration lente pour faire passer ton corps en mode repos','Le biofeedback de cohérence cardiaque (HeartMath)','Repérer les signaux du corps avant que la tension monte'],['Un rituel de respiration le soir','Moins de charge des écrans en fin de journée','Un rythme de journée qui prépare la nuit'],['Respiration et entraînement au CO₂ pour un esprit clair','Des blocs de travail sans distraction','Le biofeedback pour retrouver un calme concentré'],['Sortir du mode alerte permanent','Des micro-pauses de récupération dans ta journée','Thérapie par contraste et mouvement pour recharger (selon ton profil)'],['Respiration consciente et ancrage dans le corps','Moins de dispersion numérique','Des pratiques courtes à glisser dans ton quotidien'],['Rester calme dans les échanges difficiles','Écouter les signaux de ton corps avant de réagir','Un travail somatique pour te reconnecter aux autres'],['Des pratiques somatiques pour écouter ton corps','Une respiration lente pour calmer le bruit mental','Un journal guidé de tes sensations']],
+ F:['Une séance par semaine, en douceur','Deux séances par semaine, une progression régulière','Un démarrage intensif pour avancer vite'],months:'coaching sur 3 à 4 mois'
+};
+var ICP=['<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/>','<path d="M2 12h5l2-5 3 10 2-5h8"/>','<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>'];
+function ic(p,s){return '<svg viewBox="0 0 24 24" width="'+(s||22)+'" height="'+(s||22)+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>'}
+var box=d.getElementById('srw-in'),root=d.getElementById('srw');
+function home(){var o=EN?'/':'/en/',lf=EN?'<a href="/?bienvenue" hreflang="fr" lang="fr">FR</a><a class="on" href="/en/?bienvenue" hreflang="en" lang="en">EN</a>':'<a class="on" href="/?bienvenue" hreflang="fr" lang="fr">FR</a><a href="/en/?bienvenue" hreflang="en" lang="en">EN</a>';
+ box.innerHTML='<div class="w-lng" role="group" aria-label="'+(EN?'Language':'Langue')+'">'+lf+'</div><div class="w-scr w-home on"><img class="w-logo" src="/images/welcome/logo-blanc.png" alt="Soma Roots" width="360" height="386"><h1 class="w-h" id="srw-h">'+T.h+'</h1><p class="w-sub">'+T.sub+'</p><div class="w-pil">'+T.p.map(function(x,i){return '<span>'+ic(ICP[i],24)+x+'</span>'}).join('')+'</div><div class="w-ctas"><button type="button" class="w-cta w-p" id="w-c1"><b>'+ic('<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',24)+T.c1+' <span class="ar">→</span></b><small>'+T.c1s+'</small></button><a class="w-cta w-s" id="w-c2" href="'+(EN?'/en/#home':'/#accueil')+'"><b>'+ic('<path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/>',24)+T.c2+' <span class="ar">→</span></b><small>'+T.c2s+'</small></a></div><div class="w-foot">'+T.foot+'</div></div>';
+ d.getElementById('w-c1').onclick=function(){step=0;q()};
+ d.getElementById('w-c2').onclick=function(e){e.preventDefault();exit()};}
+function exit(){try{sessionStorage.setItem(K,'1')}catch(e){}root.style.transition='opacity .5s';root.style.opacity='0';setTimeout(function(){H.classList.remove('srw-on');root.style.opacity='';box.innerHTML=''},480)}
+window.srwExit=exit;
+var step=0,dir=1,S={};
+function tiles(){return [].slice.call(d.querySelectorAll('.pw[data-theme]'))}
+function steps(){var Qs=(typeof Q!=='undefined')?Q:[];var L=['Français','English','Português'];
+ return [
+ {h:T.q1,s:T.q1s,k:'theme',grid:1,o:tiles().map(function(p,i){var icn=p.querySelector('.ic svg');return {v:p.dataset.theme,i:i,g:p.dataset.goal,l:p.dataset.theme,d:p.dataset.goal,ic:icn?icn.outerHTML:''}})},
+ Qs[0]&&{h:Qs[0].t,s:Qs[0].s,k:'since',o:Qs[0].o.map(function(x){return {v:x,l:x}})},
+ Qs[1]&&{h:Qs[1].t,s:Qs[1].s,k:'rythme',o:Qs[1].o.map(function(x,i){return {v:x,l:x,i:i}})},
+ {h:T.lang,s:T.langs,k:'lang',o:L.map(function(x){return {v:x,l:x}})},
+ {h:T.where,s:T.wheres,k:'lieu',o:T.W.map(function(x,i){return {v:x,l:x,d:T.Wd[i]}})},
+ {h:T.em,s:T.ems,k:'email',form:1}].filter(Boolean)}
+function q(){var Z=steps(),n=Z.length;if(step>=n)return res();var z=Z[step];
+ var top='<div class="w-top"><button type="button" class="w-back" aria-label="'+T.back+'">←</button><div class="w-prog" role="progressbar" aria-valuemin="0" aria-valuemax="'+n+'" aria-valuenow="'+(step+1)+'"><i style="width:'+((step+1)/n*100)+'%"></i></div><span class="w-cnt">'+(step+1)+' / '+n+'</span></div>';
+ var body;
+ if(z.form){body='<input class="w-in" type="email" id="w-em" placeholder="'+T.ph+'" autocomplete="email" value="'+(S.email||'')+'"><label class="w-cons"><input type="checkbox" id="w-ok"'+(S.ok?' checked':'')+'><span>'+T.cons+'</span></label><div class="w-err" id="w-er"></div><button type="button" class="w-go" id="w-go">'+T.see+' →</button>'}
+ else body='<div class="'+(z.grid?'w-grid':'w-list')+'">'+z.o.map(function(o,j){return '<button type="button" class="w-o'+(S[z.k]===o.v?' on':'')+'" data-j="'+j+'">'+(o.ic?'<i class="ic">'+o.ic+'</i>':'')+'<span>'+o.l+(o.d?'<small>'+o.d+'</small>':'')+'</span></button>'}).join('')+'</div>';
+ box.innerHTML='<div class="w-scr w-q on">'+top+'<div class="w-body"><div class="w-step'+(dir<0?' bk':'')+'"><div class="w-eb">'+T.rEb+'</div><h2>'+z.h+'</h2><p class="w-hint">'+z.s+'</p>'+body+'</div></div></div>';
+ box.querySelector('.w-back').onclick=function(){dir=-1;if(step===0){home()}else{step--;q()}};
+ [].forEach.call(box.querySelectorAll('.w-o'),function(b){b.onclick=function(){var o=z.o[+b.dataset.j];S[z.k]=o.v;if(z.k==='theme'){S.goal=o.g;S.ti=o.i}if(z.k==='rythme')S.ri=o.i;b.classList.add('on');dir=1;setTimeout(function(){step++;q()},260)}});
+ if(z.form){var em=d.getElementById('w-em');setTimeout(function(){try{em.focus({preventScroll:true})}catch(e){}},300);
+  d.getElementById('w-go').onclick=function(){var v=em.value.trim(),ok=d.getElementById('w-ok').checked,er=d.getElementById('w-er');S.email=v;S.ok=ok;
+   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){er.textContent=T.eE;return}if(!ok){er.textContent=T.eC;return}
+   var g=this;g.disabled=true;g.textContent=T.sending;
+   try{if(typeof st!=='undefined'){st.theme=S.theme;st.goal=S.goal;st.since=S.since||'';st.rythme=S.rythme||'';st.lang=S.lang||st.lang;st.lieu=S.lieu||st.lieu;st.email=v;st.ok=true}}catch(e){}
+   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'3d8e2c89-e82d-479a-aa08-69727887bd39',subject:'Soma Roots · nouveau programme (écran d’accueil) : '+S.theme,from_name:'Soma Roots',email:v,theme:S.theme,objectif:S.goal,depuis:S.since||'',rythme:S.rythme||'',langue:S.lang||'',lieu:S.lieu||''})}).catch(function(){}).then(function(){dir=1;step++;q()})}}}
+function res(){var R=T.R[S.ti]||T.R[0],fm=T.F[S.ri==null?0:S.ri]||'';
+ box.innerHTML='<div class="w-scr w-q on"><div class="w-top"><button type="button" class="w-back" aria-label="'+T.back+'">←</button><div class="w-prog"><i style="width:100%"></i></div><span class="w-cnt">✓</span></div><div class="w-body"><div class="w-step w-res"><span class="w-chip">'+S.theme+'</span><h2>'+T.rH+'</h2><p class="w-hint">« '+S.goal+' » · '+T.months+' · '+(S.lieu||'')+' · '+(S.lang||'')+'</p>'+
+ '<div class="w-card"><h3>'+T.rFocus+'</h3><ul>'+R.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>'+
+ '<div class="w-card"><h3>'+T.rStart+'</h3><ul>'+T.rStartL.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="w-who"><img src="/thibault-reset/images/objects/thibault-portrait.jpg" alt="">'+T.rWho+'</div></div>'+
+ '<div class="w-card"><h3>'+T.rFmt+'</h3><p>'+fm+'</p></div>'+
+ '<div class="w-acts"><button type="button" class="w-go" id="w-dt">'+T.detail+' →</button><a class="w-ghost" id="w-call" href="https://calendly.com/thibault-postel89/new-meeting" target="_blank" rel="noopener">'+T.call+'</a></div><button type="button" class="w-ghost" id="w-hm" style="margin-top:12px;border-color:rgba(255,255,255,.3)">'+T.home+'</button><p class="w-note">'+T.note+'</p></div></div></div>';
+ box.querySelector('.w-back').onclick=function(){dir=-1;step--;q()};
+ d.getElementById('w-dt').onclick=function(){exit();setTimeout(function(){if(typeof openDP==='function')openDP()},500)};
+ d.getElementById('w-hm').onclick=exit;}
+window.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#w-call'))exit()},true);
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&H.classList.contains('srw-on')&&!box.querySelector('.w-q'))exit()});
+if(skip)return;
+H.classList.add('srw-on');try{sessionStorage.setItem(K,'1')}catch(e){}home();
+var v=root.querySelector('.w-vid');if(v&&v.dataset.src&&!matchMedia('(prefers-reduced-motion:reduce)').matches){v.src=v.dataset.src;v.classList.add('on');v.play().catch(function(){})}
+})();
+</script>
+
 <div class="wrap"><div class="fnav" id="fnav"><div class="fn-l"><button type="button" class="fn-snd" id="snd" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="2"/><rect x="17" y="14" width="4" height="7" rx="2"/></svg><span id="sndl">Son</span></button><button type="button" class="fn-next" id="sndn" hidden aria-label="Morceau suivant"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M5 5l9 7-9 7zM16 5h3v14h-3z"/></svg></button></div>
 <a class="fn-logo" href="/" aria-label="Soma Roots, accueil"><img class="fn-full" src="/thibault-reset/images/logos/somaroots-full-180.png" alt="Soma Roots" width="58" height="62"></a>
 <div class="fn-r"><a class="fn-lng" href="/en/" hreflang="en" lang="en">EN</a><button type="button" class="fn-menu" id="fnm" aria-label="Menu" aria-expanded="false" aria-controls="fnp"><span>Menu</span><svg class="fn-bg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="fn-dots" viewBox="0 0 6 20" width="6" height="18" fill="currentColor"><circle cx="3" cy="5" r="2.2"/><circle cx="3" cy="15" r="2.2"/></svg></button></div>
