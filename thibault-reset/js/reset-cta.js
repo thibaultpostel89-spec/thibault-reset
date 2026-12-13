@@ -26,6 +26,7 @@ var b=d.createElement('div');b.className='rs-stk';b.innerHTML='<button type="but
 d.body.appendChild(b);
 b.querySelector('.rs-p').onclick=function(){openF('creer=1')};
 b.querySelector('.rs-o').onclick=function(){openF('appel=1')};
+d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-rs-open]');if(!t)return;e.preventDefault();openF(t.getAttribute('data-rs-open'))});
 /* mobile : menu réduit au logo quand on descend */
 var nav=d.querySelector('.site-nav');if(!nav)return;
 var last=scrollY,mq=matchMedia('(max-width:768px)');
