@@ -1,0 +1,133 @@
+{
+  "source": "Liste fournie par Thibault, 13/12/2026",
+  "lieu": "Lisbonne et alentours",
+  "ateliers": [
+    {
+      "emoji": "🐕",
+      "nom": "Balade avec des chiens de refuge",
+      "budget": "Gratuit",
+      "budget_liste": "Gratuit",
+      "estimation": true
+    },
+    {
+      "emoji": "🌳",
+      "nom": "Bain de forêt",
+      "budget": "Gratuit en autonomie",
+      "budget_liste": "Gratuit en autonomie",
+      "estimation": true
+    },
+    {
+      "emoji": "🥾",
+      "nom": "Randonnée en nature",
+      "budget": "Gratuit",
+      "budget_liste": "Gratuit",
+      "estimation": true
+    },
+    {
+      "emoji": "🌊",
+      "nom": "Bain froid dans l'océan",
+      "budget": "Gratuit",
+      "budget_liste": "Gratuit",
+      "estimation": true
+    },
+    {
+      "emoji": "🤸",
+      "nom": "Acroyoga en plein air",
+      "budget": "Gratuit entre amis",
+      "budget_liste": "Gratuit entre amis",
+      "estimation": true
+    },
+    {
+      "emoji": "🧘",
+      "nom": "Breathwork en autonomie",
+      "budget": "Gratuit",
+      "budget_liste": "Gratuit",
+      "estimation": true
+    },
+    {
+      "emoji": "🫂",
+      "nom": "Authentic Relating",
+      "budget": "5–35 €",
+      "budget_liste": "0–20 €",
+      "estimation": true
+    },
+    {
+      "emoji": "💬",
+      "nom": "Circling",
+      "budget": "15–40 €",
+      "budget_liste": "10–25 €",
+      "estimation": true
+    },
+    {
+      "emoji": "💃",
+      "nom": "Biodanza",
+      "budget": "15–40 €",
+      "budget_liste": "10–25 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🪩",
+      "nom": "Ecstatic Dance",
+      "budget": "15–50 €",
+      "budget_liste": "15–25 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🎶",
+      "nom": "Sound Healing",
+      "budget": "20–45 €",
+      "budget_liste": "15–30 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🌱",
+      "nom": "Cueillette sauvage guidée",
+      "budget": "20–50 €",
+      "budget_liste": "15–35 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🥁",
+      "nom": "Cercle de tambours",
+      "budget": "5–35 €",
+      "budget_liste": "0–20 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🍫",
+      "nom": "Cérémonie cacao",
+      "budget": "25–50 €",
+      "budget_liste": "20–35 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🧘",
+      "nom": "TRE en groupe",
+      "budget": "20–45 €",
+      "budget_liste": "15–30 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🔥",
+      "nom": "Thérapie par contraste",
+      "budget": "25–55 €",
+      "budget_liste": "20–40 €",
+      "estimation": true
+    },
+    {
+      "emoji": "♨️",
+      "nom": "Sauna Aufguss",
+      "budget": "25–55 €",
+      "budget_liste": "20–40 €",
+      "estimation": true
+    },
+    {
+      "emoji": "🐶",
+      "nom": "Puppy Yoga",
+      "budget": "40–50 €",
+      "budget_liste": "Environ 35 €",
+      "estimation": true
+    }
+  ],
+  "note": "Budgets = ESTIMATIONS internes (pas des prix affichés). Ateliers payants : fourchette de Thibault relevée de +5 € (min) à +15 € (max), 13/12."
+}
