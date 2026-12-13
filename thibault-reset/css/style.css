@@ -781,15 +781,15 @@ button { font-family: inherit; cursor: pointer; }
 .obj-round { border-radius: 50%; }
 .float-object.obj-round.hovered { border-radius: 20px; }
 
-.obj-heartmath  { background-color: #262019; left: 50%; top: 22%; animation-delay: 0s; }
+.obj-heartmath  { background-color: #48543F; left: 50%; top: 22%; animation-delay: 0s; }
 .obj-heartmath.hovered  { background-image: linear-gradient(135deg,#352a1f,#1a1611); }
-.obj-breathingbox { background-color: #262019; left: 18%; top: 50%; animation-delay: 1.2s; }
+.obj-breathingbox { background-color: #48543F; left: 18%; top: 50%; animation-delay: 1.2s; }
 .obj-breathingbox.hovered { background-image: linear-gradient(135deg,#352a1f,#1a1611); }
-.obj-movement { background-color: #262019; left: 50%; top: 78%; animation-delay: 2s; }
+.obj-movement { background-color: #48543F; left: 50%; top: 78%; animation-delay: 2s; }
 .obj-movement.hovered { background-image: linear-gradient(135deg,#352a1f,#1a1611); }
-.obj-contrast { background-color: #262019; left: 50%; top: 50%; width: 145px; height: 145px; animation-delay: 0.6s; }
+.obj-contrast { background-color: #48543F; left: 50%; top: 50%; width: 145px; height: 145px; animation-delay: 0.6s; }
 .obj-contrast.hovered { width: 260px; height: 235px; background-image: linear-gradient(135deg,#352a1f,#1a1611); }
-.obj-rape { background-color: #262019; left: 82%; top: 50%; animation-delay: 1.8s; }
+.obj-rape { background-color: #48543F; left: 82%; top: 50%; animation-delay: 1.8s; }
 .obj-rape.hovered { background-image: linear-gradient(135deg,#352a1f,#1a1611); }
 
 @keyframes drift {
@@ -3205,26 +3205,26 @@ figure.pillar-visual { margin: 0; }
 /* ============================================================
    Palette sauge & ambre (comme l'accueil Soma Roots, 13/12)
    ============================================================ */
-:root{--bg:#5A6350;--bg-alt:#3a342e;--text:#FFFFFF;--text-secondary:#E9E4DB;--gold:#E1C88B;--gold-light:#E1C88B;--brown-deep:#252120;--border:#6a5f53;--cream:#FFFFFF;--white:#5D5349;--sage:#C6D9A5;--text-primary:#FFFFFF}
+:root{--bg:#5A6350;--bg-alt:#48543F;--text:#FFFFFF;--text-secondary:#E9E4DB;--gold:#E1C88B;--gold-light:#E1C88B;--brown-deep:#48543F;--border:#6E7A62;--cream:#FFFFFF;--white:#48543F;--sage:#C6D9A5;--text-primary:#FFFFFF}
 body{background:#5A6350;color:#FFFFFF}
 .pacer-label,.tm-label strong,.first-title,.first-card h3,.ws-teaser-title{color:var(--text)}
-.ladder-step.is-used,.team-card,.tool-card{background:#5D5349;color:#FFFFFF}
+.ladder-step.is-used,.team-card,.tool-card{background:#48543F;color:#FFFFFF}
 .btn-gold{background:var(--sage);border-color:var(--sage);color:#302B27}
 .btn-gold:hover{background:transparent;color:var(--sage);border-color:var(--sage)}
 .btn-gold-outline{background:transparent;color:var(--sage);border-color:var(--sage)}
 .btn-gold-outline:hover{background:var(--sage);color:#302B27;border-color:var(--sage)}
 /* Menu clair, texte foncé */
-.site-nav{--text:#302B27;--text-secondary:#5d5349;--gold:#5E7A45;--gold-light:#5E7A45;--border:rgba(48,43,39,.18);--cream:#302B27}
-.nav-inner,.site-nav.mobile-open .nav-mobile{background:rgba(247,242,234,.94);border-color:rgba(48,43,39,.12);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.site-nav{--text:#302B27;--text-secondary:#5d5349;--gold:#5E7A45;--gold-light:#5E7A45;--border:rgba(72,84,63,.18);--cream:#302B27}
+.nav-inner,.site-nav.mobile-open .nav-mobile{background:rgba(247,242,234,.94);border-color:rgba(72,84,63,.12);box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .nav-mobile{background:#F7F2EA}
 .site-nav .btn-gold{background:#302B27;border-color:#302B27;color:#F7F2EA}
 .site-nav .btn-gold:hover{background:transparent;color:#302B27;border-color:#302B27}
 .site-nav .btn-gold-outline{color:#302B27;border-color:#302B27}
 .site-nav .btn-gold-outline:hover{background:#302B27;color:#F7F2EA}
-.bubble-answer{background:#5D5349;color:#FFFFFF}
-.promo-panel,.first-step-panel,#experience .first-step-panel,.ws-teaser{background:#3a342e}
-.promo-ico,.bg-alt .idea,.first-card{background:#5D5349}
-.first-card-dark,.path-card-dark{background:#252120}
+.bubble-answer{background:#48543F;color:#FFFFFF}
+.promo-panel,.first-step-panel,#experience .first-step-panel,.ws-teaser{background:#48543F}
+.promo-ico,.bg-alt .idea,.first-card{background:#48543F}
+.first-card-dark,.path-card-dark{background:#48543F}
 .tool-card,.tool-body .tool-use{color:#FFFFFF}
 .photo-placeholder-box .photo-tag{color:rgba(245,239,230,.6)}
 .section-subtitle-onlight{color:var(--text-secondary);opacity:1}
