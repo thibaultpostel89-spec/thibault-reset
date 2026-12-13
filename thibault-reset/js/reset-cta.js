@@ -9,7 +9,7 @@ var st=d.createElement('style');st.textContent=
 '.rs-stk .rs-p{background:#C6D9A5;color:#302B27;border:0}.rs-stk .rs-p:hover{background:transparent;color:#C6D9A5;box-shadow:inset 0 0 0 1.5px #C6D9A5;transform:translateY(-1px)}'+
 '.rs-stk .rs-o{background:transparent;color:#C6D9A5;border:1.5px solid #C6D9A5;padding:11.5px 20px}.rs-stk .rs-o:hover{background:#C6D9A5;color:#302B27;transform:translateY(-1px)}'+
 '@media(max-width:700px){.rs-stk{width:calc(100% - 20px);bottom:10px}.rs-stk button{flex:1;font-size:13.5px;padding:12px 10px;white-space:normal}.rs-stk .rs-o{flex:.7}body{padding-bottom:84px}}'+
-'.rs-fr{position:fixed;inset:0;z-index:200;display:none}.rs-fr.on{display:block}.rs-fr iframe{width:100%;height:100%;border:0;background:transparent}html.rs-lock,html.rs-lock body{overflow:hidden}'+
+'.rs-fr{position:fixed;inset:0;z-index:200;display:none}.rs-fr.on{display:block}.rs-fx{position:absolute;top:14px;right:14px;z-index:2;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:rgba(48,43,39,.75);color:#fff;font:700 14px Manrope,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}.rs-fr iframe{width:100%;height:100%;border:0;background:transparent}html.rs-lock,html.rs-lock body{overflow:hidden}'+
 '@media(max-width:768px){.site-nav .nav-inner{transition:max-width .4s ease,padding .4s ease;max-width:640px;margin-left:auto;margin-right:auto}'+
 '.site-nav.rs-mini .nav-inner{max-width:70px;padding:6px;justify-content:center;cursor:pointer}'+
 '.site-nav.rs-mini .nav-inner>*:not(.nav-logo),.site-nav.rs-mini .nav-logo-text-link{display:none!important}.site-nav.rs-mini .nav-logo{gap:0}'+
@@ -17,7 +17,7 @@ var st=d.createElement('style');st.textContent=
 d.head.appendChild(st);
 /* fenêtre flottante */
 var fr2=d.createElement('div');fr2.className='rs-fr';d.body.appendChild(fr2);
-function openF(q){fr2.innerHTML='<iframe title="Soma Roots" src="'+home+'?embed=1&'+q+'"></iframe>';fr2.classList.add('on');d.documentElement.classList.add('rs-lock')}
+function openF(q){fr2.innerHTML='<iframe title="Soma Roots" src="'+home+'?embed=1&'+q+'"></iframe><button type="button" class="rs-fx">'+(d.documentElement.lang==='fr'?'✕ Revenir au site':'✕ Back to the site')+'</button>';fr2.querySelector('.rs-fx').onclick=closeF;fr2.classList.add('on');d.documentElement.classList.add('rs-lock')}
 function closeF(){fr2.classList.remove('on');fr2.innerHTML='';d.documentElement.classList.remove('rs-lock')}
 addEventListener('message',function(e){if(e.origin===location.origin&&e.data==='sr-close')closeF()});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&fr2.classList.contains('on'))closeF()});
