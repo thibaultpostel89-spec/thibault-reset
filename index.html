@@ -415,7 +415,7 @@ html.srw-on #fnav,html.srw-on .stk{visibility:hidden}
 var d=document,H=d.documentElement,EN=(H.lang||'').indexOf('en')===0,K='sr-welcome',SEC=true;
 var skip=false;try{skip=sessionStorage.getItem(K)==='1'}catch(e){}
 if(location.search||location.hash)skip=true;
-var force=/[?&]bienvenue\b/.test(location.search),V2=/[?&]v=2\b/.test(location.search);if(force){skip=false;try{history.replaceState(null,'',location.pathname)}catch(e){}}
+var force=/[?&]bienvenue\b/.test(location.search),V2=!/[?&]v=1\b/.test(location.search);if(force){skip=false;try{history.replaceState(null,'',location.pathname)}catch(e){}}
 try{if(!force&&d.referrer&&new URL(d.referrer).host===location.host)skip=true}catch(e){}
 if(/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|whatsapp/i.test(navigator.userAgent))skip=true;
 var T=EN?{
