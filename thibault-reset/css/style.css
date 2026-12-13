@@ -3205,8 +3205,8 @@ figure.pillar-visual { margin: 0; }
 /* ============================================================
    Palette sauge & ambre (comme l'accueil Soma Roots, 13/12)
    ============================================================ */
-:root{--bg:#5A6350;--bg-alt:#48543F;--text:#FFFFFF;--text-secondary:#E9E4DB;--gold:#E1C88B;--gold-light:#E1C88B;--brown-deep:#48543F;--border:#6E7A62;--cream:#FFFFFF;--white:#48543F;--sage:#C6D9A5;--text-primary:#FFFFFF}
-body{background:#5A6350;color:#FFFFFF}
+:root{--bg:#515A47;--bg-alt:#48543F;--text:#FFFFFF;--text-secondary:#E9E4DB;--gold:#E1C88B;--gold-light:#E1C88B;--brown-deep:#48543F;--border:#6E7A62;--cream:#FFFFFF;--white:#48543F;--sage:#C6D9A5;--text-primary:#FFFFFF}
+body{background:#515A47;color:#FFFFFF}
 .pacer-label,.tm-label strong,.first-title,.first-card h3,.ws-teaser-title{color:var(--text)}
 .ladder-step.is-used,.team-card,.tool-card{background:#48543F;color:#FFFFFF}
 .btn-gold{background:var(--sage);border-color:var(--sage);color:#302B27}
