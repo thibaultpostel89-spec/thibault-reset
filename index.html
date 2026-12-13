@@ -314,9 +314,12 @@ body.on-intuition .fgl .g-intuition,body.on-calme .fgl .g-calme,body.on-focus .f
 #srw{position:fixed;inset:0;z-index:9000;display:none;color:#fff;font-family:Manrope,sans-serif;background:#2f3828;overflow:hidden}
 html.srw-on #srw{display:block}html.srw-on,html.srw-on body{overflow:hidden!important}
 html.srw-on #fnav,html.srw-on .stk{visibility:hidden}
-#srw .w-bg{position:absolute;inset:-4%;background:#3b4532 url(/images/welcome/fond-nerfs.webp) 60% 50%/cover no-repeat;animation:wDrift 40s ease-in-out infinite alternate;will-change:transform}
+#srw .w-bg{position:absolute;inset:-4%;background:#3b4532 url(/images/welcome/fond-nerfs.webp) 60% 50%/cover no-repeat;animation:wDrift 40s ease-in-out infinite alternate;will-change:transform;filter:saturate(.95) brightness(.92)}
 #srw video.w-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}#srw video.w-vid.on{display:block}
-#srw .w-ov{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(47,56,40,.34),rgba(36,43,31,.62) 80%),linear-gradient(180deg,rgba(36,43,31,.2),rgba(36,43,31,.55))}
+#srw .w-ov{position:absolute;inset:0;background:radial-gradient(ellipse 48% 52% at 50% 52%,rgba(30,38,26,.66),rgba(30,38,26,.42) 60%,rgba(30,38,26,.2) 100%)}
+#srw.wq .w-ov{background:rgba(30,38,26,.62)!important}#srw.wq .w-bl{-webkit-mask-image:none;mask-image:none}
+#srw .w-bl{position:absolute;inset:0;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);-webkit-mask-image:radial-gradient(ellipse 40% 46% at 50% 52%,#000 35%,transparent 100%);mask-image:radial-gradient(ellipse 40% 46% at 50% 52%,#000 35%,transparent 100%)}
+
 @keyframes wDrift{from{transform:scale(1) translate(0,0)}to{transform:scale(1.07) translate(-1.5%,-1%)}}
 #srw .w-scr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 22px;overflow-y:auto;text-align:center;opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}
 #srw .w-scr.on{opacity:1;transform:none;pointer-events:auto}
@@ -381,6 +384,8 @@ html.srw-on #fnav,html.srw-on .stk{visibility:hidden}
 #srw .w-x{position:absolute;top:18px;left:18px;z-index:3;color:#fff;opacity:.75;font-size:13px;text-decoration:underline;background:none;border:0;cursor:pointer;font-family:inherit}
 @media (max-width:760px){
  #srw .w-bg{background-image:url(/images/welcome/fond-nerfs-mobile.webp);background-position:50% 50%}
+ #srw .w-bl{-webkit-mask-image:radial-gradient(ellipse 70% 48% at 50% 50%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 70% 48% at 50% 50%,#000 40%,transparent 100%)}
+ #srw .w-ov{background:radial-gradient(ellipse 75% 55% at 50% 50%,rgba(30,38,26,.66),rgba(30,38,26,.44) 65%,rgba(30,38,26,.25) 100%)}
  #srw .w-scr.w-home{justify-content:flex-start;padding:64px 18px 26px}
  #srw .w-logo{width:96px;margin-bottom:14px}
  #srw h1.w-h{font-size:31px;margin-bottom:10px}
@@ -397,7 +402,7 @@ html.srw-on #fnav,html.srw-on .stk{visibility:hidden}
 @media (max-width:370px){#srw .w-pil span{font-size:12px;padding:2px 6px}}
 @media (prefers-reduced-motion:reduce){#srw .w-bg{animation:none}#srw .w-step{animation:none}}
 </style>
-<div id="srw" role="dialog" aria-modal="true" aria-labelledby="srw-h"><div class="w-bg" aria-hidden="true"></div><video class="w-vid" muted loop playsinline preload="none" aria-hidden="true" data-src=""></video><div class="w-ov" aria-hidden="true"></div><div id="srw-in"></div></div>
+<div id="srw" role="dialog" aria-modal="true" aria-labelledby="srw-h"><div class="w-bg" aria-hidden="true"></div><video class="w-vid" muted loop playsinline preload="none" aria-hidden="true" data-src=""></video><div class="w-bl" aria-hidden="true"></div><div class="w-ov" aria-hidden="true"></div><div id="srw-in"></div></div>
 <script>
 (function(){
 var d=document,H=d.documentElement,EN=(H.lang||'').indexOf('en')===0,K='sr-welcome';
@@ -434,7 +439,7 @@ var T=EN?{
 var ICP=['<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/>','<path d="M2 12h5l2-5 3 10 2-5h8"/>','<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>'];
 function ic(p,s){return '<svg viewBox="0 0 24 24" width="'+(s||22)+'" height="'+(s||22)+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>'}
 var box=d.getElementById('srw-in'),root=d.getElementById('srw');
-function home(){var o=EN?'/':'/en/',lf=EN?'<a href="/?bienvenue" hreflang="fr" lang="fr">FR</a><a class="on" href="/en/?bienvenue" hreflang="en" lang="en">EN</a>':'<a class="on" href="/?bienvenue" hreflang="fr" lang="fr">FR</a><a href="/en/?bienvenue" hreflang="en" lang="en">EN</a>';
+function home(){root.classList.remove('wq');var o=EN?'/':'/en/',lf=EN?'<a href="/?bienvenue" hreflang="fr" lang="fr">FR</a><a class="on" href="/en/?bienvenue" hreflang="en" lang="en">EN</a>':'<a class="on" href="/?bienvenue" hreflang="fr" lang="fr">FR</a><a href="/en/?bienvenue" hreflang="en" lang="en">EN</a>';
  box.innerHTML='<div class="w-lng" role="group" aria-label="'+(EN?'Language':'Langue')+'">'+lf+'</div><div class="w-scr w-home on"><img class="w-logo" src="/images/welcome/logo-blanc.png" alt="Soma Roots" width="360" height="386"><h1 class="w-h" id="srw-h">'+T.h+'</h1><p class="w-sub">'+T.sub+'</p><div class="w-pil">'+T.p.map(function(x,i){return '<span>'+ic(ICP[i],24)+x+'</span>'}).join('')+'</div><div class="w-ctas"><button type="button" class="w-cta w-p" id="w-c1"><b>'+ic('<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',24)+T.c1+' <span class="ar">→</span></b><small>'+T.c1s+'</small></button><a class="w-cta w-s" id="w-c2" href="'+(EN?'/en/#home':'/#accueil')+'"><b>'+ic('<path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/>',24)+T.c2+' <span class="ar">→</span></b><small>'+T.c2s+'</small></a></div><div class="w-foot">'+T.foot+'</div></div>';
  d.getElementById('w-c1').onclick=function(){step=0;q()};
  d.getElementById('w-c2').onclick=function(e){e.preventDefault();exit()};}
@@ -450,7 +455,7 @@ function steps(){var Qs=(typeof Q!=='undefined')?Q:[];var L=['Français','Englis
  {h:T.lang,s:T.langs,k:'lang',o:L.map(function(x){return {v:x,l:x}})},
  {h:T.where,s:T.wheres,k:'lieu',o:T.W.map(function(x,i){return {v:x,l:x,d:T.Wd[i]}})},
  {h:T.em,s:T.ems,k:'email',form:1}].filter(Boolean)}
-function q(){var Z=steps(),n=Z.length;if(step>=n)return res();var z=Z[step];
+function q(){root.classList.add('wq');var Z=steps(),n=Z.length;if(step>=n)return res();var z=Z[step];
  var top='<div class="w-top"><button type="button" class="w-back" aria-label="'+T.back+'">←</button><div class="w-prog" role="progressbar" aria-valuemin="0" aria-valuemax="'+n+'" aria-valuenow="'+(step+1)+'"><i style="width:'+((step+1)/n*100)+'%"></i></div><span class="w-cnt">'+(step+1)+' / '+n+'</span></div>';
  var body;
  if(z.form){body='<input class="w-in" type="email" id="w-em" placeholder="'+T.ph+'" autocomplete="email" value="'+(S.email||'')+'"><label class="w-cons"><input type="checkbox" id="w-ok"'+(S.ok?' checked':'')+'><span>'+T.cons+'</span></label><div class="w-err" id="w-er"></div><button type="button" class="w-go" id="w-go">'+T.see+' →</button>'}
