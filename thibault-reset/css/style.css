@@ -3360,3 +3360,13 @@ main>section.video-hero:first-child>.container{padding-top:56px}
 .hero-v2 .hero-eyebrow span,.hero-v2 .hero-subtitle .hl{white-space:nowrap}
 @media(min-width:761px){.hero-v2 .hero-cta{padding:1.15rem 2.6rem;font-size:1.12rem}}
 .hero-v2{max-width:100%;box-sizing:border-box}.hero-v2 .hero-eyebrow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;max-width:100%}
+
+/* Programme = équipe (13/12) */
+.pg-tm{max-width:1000px;margin:0 auto 34px}
+.pg-tm-k{text-align:center;color:#E1C88B;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin:0 0 14px}
+.pg-tm-g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pg-tm-c{display:flex;gap:14px;align-items:flex-start;background:#3B4532;border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:16px}
+.pg-tm-c img,.pg-tm-c .pg-sil{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.pg-tm-c b{display:block;color:#FFFFFF;font-size:1rem;margin-bottom:4px}
+.pg-tm-c p{margin:0;color:#FFFFFF;font-size:.9rem;line-height:1.45;opacity:1}
+@media(max-width:760px){.pg-tm-g{grid-template-columns:1fr}}
