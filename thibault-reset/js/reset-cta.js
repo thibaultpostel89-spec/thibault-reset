@@ -5,9 +5,9 @@ var d=document,fr=(d.documentElement.lang||'').slice(0,2)==='fr',home=fr?'/':'/e
 var T=fr?{c:'Crée ton programme de coaching',a:'Réserver un appel',x:'Fermer'}:{c:'Create your coaching programme',a:'Book a call',x:'Close'};
 var st=d.createElement('style');st.textContent=
 '.rs-stk{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:90;display:flex;gap:8px;align-items:center;background:rgba(243,238,228,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(74,59,44,.14);border-radius:99px;padding:7px;box-shadow:0 10px 30px rgba(74,59,44,.18);white-space:nowrap}'+
-'.rs-stk button{font:700 15px Manrope,sans-serif;border-radius:99px;padding:13px 22px;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s,transform .2s;line-height:1.2}'+
-'.rs-stk .rs-p{background:#4A3B2C;color:#fff;border:0}.rs-stk .rs-p:hover{background:transparent;color:#4A3B2C;box-shadow:inset 0 0 0 1.5px #4A3B2C;transform:translateY(-1px)}'+
-'.rs-stk .rs-o{background:transparent;color:#4A3B2C;border:1.5px solid #4A3B2C;padding:11.5px 20px}.rs-stk .rs-o:hover{background:#4A3B2C;color:#fff;transform:translateY(-1px)}'+
+'.rs-stk button{font:600 15px Manrope,sans-serif;border-radius:99px;padding:13px 22px;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s,transform .2s;line-height:1.2}'+
+'.rs-stk .rs-p{background:#B08D57;color:#fff;border:0}.rs-stk .rs-p:hover{background:#fff;color:#B08D57;box-shadow:inset 0 0 0 1.5px #B08D57;transform:translateY(-1px)}'+
+'.rs-stk .rs-o{background:transparent;color:#4F7A52;border:1.5px solid #4F7A52;padding:11.5px 20px}.rs-stk .rs-o:hover{background:#4F7A52;color:#fff;transform:translateY(-1px)}'+
 '@media(max-width:700px){.rs-stk{width:calc(100% - 20px);bottom:10px}.rs-stk button{flex:1;font-size:13.5px;padding:12px 10px;white-space:normal}.rs-stk .rs-o{flex:.7}body{padding-bottom:84px}}'+
 '.rs-fr{position:fixed;inset:0;z-index:200;display:none}.rs-fr.on{display:block}.rs-fr iframe{width:100%;height:100%;border:0;background:transparent}html.rs-lock,html.rs-lock body{overflow:hidden}'+
 '@media(max-width:768px){.site-nav .nav-inner{transition:max-width .4s ease,padding .4s ease;max-width:640px;margin-left:auto;margin-right:auto}'+

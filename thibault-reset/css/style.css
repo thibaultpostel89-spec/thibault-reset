@@ -3198,14 +3198,8 @@ figure.pillar-visual { margin: 0; }
   .nav-logo-sub { font-size: 13px; }
 }
 
-/* ===== CTA : mêmes couleurs et police que l'accueil Soma Roots, effet de survol ===== */
-.btn{font-family:'Manrope',sans-serif;font-weight:700;border-radius:999px;transition:background .3s ease,color .3s ease,border-color .3s ease,transform .2s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn-gold{background:#4A3B2C;border-color:#4A3B2C;color:#fff}
-.btn-gold:hover{background:transparent;color:#4A3B2C;border-color:#4A3B2C}
-.btn-gold-outline{background:transparent;color:#4A3B2C;border-color:#4A3B2C}
-.btn-gold-outline:hover{background:#4A3B2C;color:#fff;border-color:#4A3B2C}
-.bg-dark .btn-gold,.hero .btn-gold,.page-hero .btn-gold,.first-card-dark .btn-gold,.offer-dark .btn-gold,.path-card-dark .btn-gold,.on-dark .btn-gold,.btn-gold.hero-cta{background:#B08D57;border-color:#B08D57;color:#fff}
-.bg-dark .btn-gold:hover,.hero .btn-gold:hover,.page-hero .btn-gold:hover,.first-card-dark .btn-gold:hover,.offer-dark .btn-gold:hover,.path-card-dark .btn-gold:hover,.on-dark .btn-gold:hover,.btn-gold.hero-cta:hover{background:transparent;color:#F3E2C4;border-color:#F3E2C4}
-.bg-dark .btn-gold-outline,.hero .btn-gold-outline,.page-hero .btn-gold-outline,.first-card-dark .btn-gold-outline,.offer-dark .btn-gold-outline,.path-card-dark .btn-gold-outline,.on-dark .btn-gold-outline{color:#F3E2C4;border-color:#F3E2C4}
-.bg-dark .btn-gold-outline:hover,.hero .btn-gold-outline:hover,.page-hero .btn-gold-outline:hover,.first-card-dark .btn-gold-outline:hover,.offer-dark .btn-gold-outline:hover,.path-card-dark .btn-gold-outline:hover,.on-dark .btn-gold-outline:hover{background:#F3E2C4;color:#4A3B2C;border-color:#F3E2C4}
+/* ===== Touches de vert : boutons secondaires (fonds clairs seulement) ===== */
+.btn-gold-outline{color:#4F7A52;border-color:#4F7A52}
+.btn-gold-outline:hover{background:#4F7A52;color:#fff;border-color:#4F7A52}
+.bg-dark .btn-gold-outline,.hero .btn-gold-outline,.page-hero .btn-gold-outline,.first-card-dark .btn-gold-outline,.offer-dark .btn-gold-outline,.path-card-dark .btn-gold-outline,.on-dark .btn-gold-outline{color:var(--gold);border-color:var(--gold)}
+.bg-dark .btn-gold-outline:hover,.hero .btn-gold-outline:hover,.page-hero .btn-gold-outline:hover,.first-card-dark .btn-gold-outline:hover,.offer-dark .btn-gold-outline:hover,.path-card-dark .btn-gold-outline:hover,.on-dark .btn-gold-outline:hover{background:var(--gold);color:#fff;border-color:var(--gold)}
