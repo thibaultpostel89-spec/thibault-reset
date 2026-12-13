@@ -198,7 +198,12 @@ body.on .lb.act .pill{fill:#4A3B2C;stroke:#4A3B2C}body.on .lb.act .pt{fill:#F3E2
 .free{display:inline-block;transform:rotate(-3deg);background:var(--gold);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;margin-left:8px}
 .note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
 @media(max-width:700px){.th{grid-template-columns:1fr}.th h1{font-size:38px}.th p.s{font-size:15px}.fig svg{width:118%;margin:0 -9%}nav .links a{display:none}.qm{padding:22px 18px}.qm h2{font-size:25px}}
-html,body{overflow-x:clip}.lb .pill,.lb .pt{transform-box:fill-box;transform-origin:center;transform:scale(1.15)}
+html,body{overflow-x:clip}.btn,.cta2,.cta3,.qnav .go,.cm .cm-go{transition:background .3s ease,color .3s ease,box-shadow .3s ease,transform .2s ease,border-color .3s ease!important}
+.btn:not(.btn-o):hover,.cta2:hover,.qnav .go:not(:disabled):hover,.cm .cm-go:hover{background:transparent!important;color:var(--deep)!important;box-shadow:inset 0 0 0 1.5px var(--deep)!important;transform:translateY(-1px)}
+.btn-o:hover{background:var(--deep)!important;color:#fff!important;border-color:var(--deep)!important;transform:translateY(-1px)}
+.cta3:hover{background:rgba(176,141,87,.14)!important}
+.btn-hero:hover{background:rgba(255,255,255,.35)!important;box-shadow:inset 0 0 0 1.5px var(--deep),0 0 26px rgba(242,204,126,.55)!important}
+.lb .pill,.lb .pt{transform-box:fill-box;transform-origin:center;transform:scale(1.15)}
 .sn-link rect,.sn-link text{transform-box:fill-box;transform-origin:center;transform:scale(1.2)}
 @media(max-width:700px){.lb .pill,.lb .pt{transform:scale(1.4)}.sn-link rect,.sn-link text{transform:scale(1.6)}}
 .cm{position:fixed;inset:0;z-index:200;background:rgba(43,34,25,.55);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
