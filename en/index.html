@@ -314,9 +314,9 @@ body.on-intuition .fgl .g-intuition,body.on-calme .fgl .g-calme,body.on-focus .f
 #srw{position:fixed;inset:0;z-index:9000;display:none;color:#fff;font-family:Manrope,sans-serif;background:#2f3828;overflow:hidden}
 html.srw-on #srw{display:block}html.srw-on,html.srw-on body{overflow:hidden!important}
 html.srw-on #fnav,html.srw-on .stk{visibility:hidden}
-#srw .w-bg{position:absolute;inset:-4%;background:#3b4532 url(/images/tronc-mousse.webp) 30% 50%/cover no-repeat;animation:wDrift 40s ease-in-out infinite alternate;will-change:transform}
+#srw .w-bg{position:absolute;inset:-4%;background:#3b4532 url(/images/welcome/fond-nerfs.webp) 60% 50%/cover no-repeat;animation:wDrift 40s ease-in-out infinite alternate;will-change:transform}
 #srw video.w-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}#srw video.w-vid.on{display:block}
-#srw .w-ov{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(47,56,40,.42),rgba(36,43,31,.7) 78%),linear-gradient(180deg,rgba(36,43,31,.2),rgba(36,43,31,.55))}
+#srw .w-ov{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(47,56,40,.34),rgba(36,43,31,.62) 80%),linear-gradient(180deg,rgba(36,43,31,.2),rgba(36,43,31,.55))}
 @keyframes wDrift{from{transform:scale(1) translate(0,0)}to{transform:scale(1.07) translate(-1.5%,-1%)}}
 #srw .w-scr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 22px;overflow-y:auto;text-align:center;opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}
 #srw .w-scr.on{opacity:1;transform:none;pointer-events:auto}
@@ -380,6 +380,7 @@ html.srw-on #fnav,html.srw-on .stk{visibility:hidden}
 #srw .w-note{font-size:13px;opacity:.75;margin-top:18px;line-height:1.5}
 #srw .w-x{position:absolute;top:18px;left:18px;z-index:3;color:#fff;opacity:.75;font-size:13px;text-decoration:underline;background:none;border:0;cursor:pointer;font-family:inherit}
 @media (max-width:760px){
+ #srw .w-bg{background-image:url(/images/welcome/fond-nerfs-mobile.webp);background-position:50% 50%}
  #srw .w-scr.w-home{justify-content:flex-start;padding:64px 18px 26px}
  #srw .w-logo{width:96px;margin-bottom:14px}
  #srw h1.w-h{font-size:31px;margin-bottom:10px}
