@@ -3417,3 +3417,10 @@ main>section.video-hero:first-child>.container{padding-top:56px}
 .px-dn{font-family:Manrope,sans-serif;font-size:14px;font-weight:700;color:#C6D9A5;text-decoration:none;margin-top:4px}.px-dn:hover{text-decoration:underline}
 .pg-inc{margin:8px 0 4px}.pg-then{font-size:14px;margin:4px 0 0}
 #pg-d1{scroll-margin-top:110px}
+
+/* 14/12 : méthode — étiquettes sur l'image (mobile), cohérence cardiaque 5/5 */
+.tm-pins{display:none}
+@media (max-width:760px){.tm-pins{display:block;position:absolute;left:0;top:0;width:100%;aspect-ratio:1/1;pointer-events:none}.tm-pins b{position:absolute;transform:translateY(-50%);font-family:var(--font-serif);font-weight:400;font-size:15px;line-height:1;color:#302B27;background:rgba(245,239,230,.85);padding:3px 7px;border-radius:6px;white-space:nowrap}}
+@keyframes pace { 0% { transform: scale(0.55); } 50% { transform: scale(1); } 100% { transform: scale(0.55); } }
+@keyframes show-in { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes show-out { 0% { opacity: 0; } 50% { opacity: 1; } 100% { opacity: 0; } }
